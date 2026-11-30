@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**107 notebooks · 741 lessons · 2140 practice questions.**
+**108 notebooks · 746 lessons · 2160 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -94,7 +94,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Deep Learning & LLMs
 
-10 notebooks · 81 lessons · 200 questions
+11 notebooks · 86 lessons · 220 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -108,6 +108,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 8 | [Building With LLMs](05-deep-learning-llms/08_llm-apps.ipynb) | 8 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/08_llm-apps.ipynb) |
 | 9 | [RAG & Retrieval](05-deep-learning-llms/09_rag.ipynb) | 9 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/09_rag.ipynb) |
 | 10 | [Agents, Evals & Production](05-deep-learning-llms/10_agents-production.ipynb) | 10 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/10_agents-production.ipynb) |
+| 11 | [Generative Models: Autoencoders, VAEs, GANs & Diffusion](05-deep-learning-llms/11_generative.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/11_generative.ipynb) |
 
 ## DSA Interview Handbook
 

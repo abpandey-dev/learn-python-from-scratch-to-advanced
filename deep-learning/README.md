@@ -1,6 +1,6 @@
 # Deep Learning & LLMs
 
-10 topics · theory with 51 theory questions · 81 lessons from basics to advanced · 200 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
+11 topics · theory with 57 theory questions · 86 lessons from basics to advanced · 220 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, and generative models (autoencoders, VAEs, GANs, diffusion) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/
 
@@ -18,6 +18,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Building With LLMs](#building-with-llms) — Writing real LLM applications: prompts and few-shot examples, tokens and costs, context budgets, structured output, retries, streaming, tool calling and caching, then calling the Claude API.
 - [RAG & Retrieval](#rag-retrieval) — Answering from your own documents: chunking, TF-IDF and BM25, vector search, approximate indexes, fusion, MMR, re-ranking, citations and measuring retrieval with recall, MRR and nDCG.
 - [Agents, Evals & Production](#agents-evals-production) — Taking LLMs to production: agent loops and their guard rails, evaluation metrics and comparing models fairly, latency, cost, rate limiting, safety checks, quantisation, fine-tuning and monitoring drift.
+- [Generative Models: Autoencoders, VAEs, GANs & Diffusion](#generative-models-autoencoders-vaes-gans-diffusion) — How models create new images, audio and data: autoencoders and reconstruction error, transposed convolutions, the VAE's reparameterisation trick, KL term and latent interpolation, GAN losses, vanishing gradients, mode collapse and the optimal discriminator, and diffusion — noise schedules, the forward jump, predicting noise, DDPM and DDIM steps, classifier-free guidance — plus FID and why Stable Diffusion works in a latent space.
 
 ## Tensors & Layers
 
@@ -268,6 +269,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Quantise to 8 Bits](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/agents-production/quantise-to-8-bits) | Medium | Fewer bits, small errors |
 | 19 | [LoRA Parameters](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/agents-production/lora-parameters) | Easy | Fine-tune a tiny slice |
 | 20 | [Population Stability Index](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/agents-production/population-stability-index) | Medium | Has the input drifted? |
+
+## Generative Models: Autoencoders, VAEs, GANs & Diffusion
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Encode, Decode, Measure the Error](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/encode-decode-measure-the-error) | Easy | A linear autoencoder |
+| 2 | [Reconstruction Error as an Anomaly Score](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/reconstruction-error-as-an-anomaly-score) | Easy | Normal data reconstructs well |
+| 3 | [Upsample With a Transposed Convolution](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/upsample-with-a-transposed-convolution) | Medium | How decoders grow images |
+| 4 | [The Reparameterisation Trick](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/the-reparameterisation-trick) | Easy | Sampling you can backpropagate through |
+| 5 | [The VAE's KL Term](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/the-vaes-kl-term) | Medium | Keep the latent space tidy |
+| 6 | [Balance Reconstruction and KL (β-VAE)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/balance-reconstruction-and-kl-vae) | Medium | The VAE loss |
+| 7 | [Interpolate Between Two Latents](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/interpolate-between-two-latents) | Medium | Linear vs spherical (slerp) |
+| 8 | [GAN Losses](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/gan-losses) | Easy | The discriminator vs the generator |
+| 9 | [Why the Generator Uses −log D](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/why-the-generator-uses-log-d) | Medium | Saturating vs non-saturating loss |
+| 10 | [Detect Mode Collapse](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/detect-mode-collapse) | Medium | Is the generator only making one kind of thing? |
+| 11 | [The Best Possible Discriminator](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/the-best-possible-discriminator) | Medium | D*(x) = p_data / (p_data + p_g) |
+| 12 | [A Diffusion Noise Schedule](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/a-diffusion-noise-schedule) | Easy | How much signal is left at step t? |
+| 13 | [Jump Straight to Step t](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/jump-straight-to-step-t) | Easy | The forward process in one line |
+| 14 | [Predict the Clean Image From Predicted Noise](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/predict-the-clean-image-from-predicted-noise) | Medium | What the network really learns |
+| 15 | [One DDPM Sampling Step](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/one-ddpm-sampling-step) | Medium | Denoise a little, add a little noise |
+| 16 | [A Deterministic DDIM Step](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/a-deterministic-ddim-step) | Medium | Fewer steps, no fresh noise |
+| 17 | [Classifier-Free Guidance](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/classifier-free-guidance) | Easy | How strongly to follow the prompt |
+| 18 | [Linear vs Cosine Schedules](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/linear-vs-cosine-schedules) | Medium | Don't destroy the image too early |
+| 19 | [Fréchet Distance Between Feature Sets](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/fr-chet-distance-between-feature-sets) | Hard | How FID scores generators |
+| 20 | [Why Stable Diffusion Works in Latent Space](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/why-stable-diffusion-works-in-latent-space) | Easy | Compress first, then diffuse |
 
 ## Build
 

@@ -69,6 +69,7 @@ NOTES = {
  "llm-apps": ("The model is a brilliant colleague with no memory. Your code holds the history, the tools and the checks.", "Context limits, cost, structured output, tool calling, retries and prompt injection."),
  "rag": ("RAG is an open-book exam: first find the right pages, then answer from them.", "Chunking, hybrid search, re-ranking, and measuring retrieval separately from the answer."),
  "agents-production": ("An agent is an employee in a loop. Give it a budget, limited permissions and someone checking its work.", "When not to use agents, evals, latency percentiles, safety and monitoring."),
+ "generative": ("A diffusion model is a sculptor working backwards: start from a block of pure noise and chip a little away at every step until a picture appears.", "Autoencoder vs VAE, the reparameterisation trick and KL term, GAN losses, mode collapse and instability, the diffusion forward and reverse process, guidance, latent diffusion and FID."),
 },
 "handbook": {
  "arrays": ("Hash maps trade a little memory for a huge speed-up: remember what you've seen, rather than searching again.", "Spotting hash-map and prefix-sum patterns, and in-place tricks."),

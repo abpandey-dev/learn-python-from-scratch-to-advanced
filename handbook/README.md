@@ -1,6 +1,6 @@
 # DSA Interview Handbook
 
-15 topics · theory with 99 theory questions · 96 lessons from basics to advanced · 300 most-asked interview questions · Python · brute force and optimal solution for each, with a step-by-step animation of the optimal one.
+16 topics · theory with 105 theory questions · 102 lessons from basics to advanced · 320 most-asked interview questions · Python · brute force and optimal solution for each, with a step-by-step animation of the optimal one.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/
 
@@ -23,6 +23,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Tries](#tries) — Prefix trees: share common prefixes so insert, search and 'starts with' cost O(length of the word).
 - [Bit Manipulation](#bit-manipulation) — Work on the binary digits directly: XOR cancelling, n & (n − 1), masks and per-bit counting.
 - [Sorting](#sorting) — How sorting really works and how interviews use it: insertion, merge, quick and heap sort, quickselect, counting and radix sort, stability, custom comparators, and counting inversions while you merge.
+- [Math & Matrix](#math-matrix) — The 'math and geometry' category: walking matrices in spirals and diagonals, in-place tricks, rotation and shifting; primes with a sieve, GCD and Euclid, modular arithmetic and fast exponentiation, big-number arithmetic on strings, cycle detection, and geometry with slopes and rectangles.
 
 ## Arrays & Hashing
 
@@ -398,6 +399,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Make Lexicographically Smallest Array by Swapping Elements](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/make-lexicographically-smallest-array-by-swapping-elements) | [2948](https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/) | Medium | Sort, group, redistribute |
 | 19 | [Minimum Increment to Make Array Unique](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/minimum-increment-to-make-array-unique) | [945](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | Medium | Sort, then push each up |
 | 20 | [Arithmetic Subarrays](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/arithmetic-subarrays) | [1630](https://leetcode.com/problems/arithmetic-subarrays/) | Medium | Sort each query, or check without sorting |
+
+## Math & Matrix
+
+| # | Question | LeetCode | Level | Pattern |
+|---|---|---|---|---|
+| 1 | [Spiral Matrix II](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/spiral-matrix-ii) | [59](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Shrinking boundaries |
+| 2 | [Game of Life](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/game-of-life) | [289](https://leetcode.com/problems/game-of-life/) | Medium | Encode two states per cell |
+| 3 | [Diagonal Traverse](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/diagonal-traverse) | [498](https://leetcode.com/problems/diagonal-traverse/) | Medium | Anti-diagonals share i + j |
+| 4 | [Toeplitz Matrix](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/toeplitz-matrix) | [766](https://leetcode.com/problems/toeplitz-matrix/) | Easy | Compare with the up-left neighbour |
+| 5 | [Matrix Diagonal Sum](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/matrix-diagonal-sum) | [1572](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Don't count the centre twice |
+| 6 | [Determine Whether Matrix Can Be Obtained By Rotation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/determine-whether-matrix-can-be-obtained-by-rotation) | [1886](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | Index maps for each rotation |
+| 7 | [Shift 2D Grid](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/shift-2d-grid) | [1260](https://leetcode.com/problems/shift-2d-grid/) | Easy | Treat the grid as one flat array |
+| 8 | [Check if Every Row and Column Contains All Numbers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/check-if-every-row-and-column-contains-all-numbers) | [2133](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/) | Easy | Sets per row and column |
+| 9 | [Count Primes](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/count-primes) | [204](https://leetcode.com/problems/count-primes/) | Medium | Sieve of Eratosthenes |
+| 10 | [Find Greatest Common Divisor of Array](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/find-greatest-common-divisor-of-array) | [1979](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | Euclid's algorithm |
+| 11 | [Greatest Common Divisor of Strings](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/greatest-common-divisor-of-strings) | [1071](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | GCD of lengths |
+| 12 | [Factorial Trailing Zeroes](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/factorial-trailing-zeroes) | [172](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | Count factors of 5 |
+| 13 | [Multiply Strings](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/multiply-strings) | [43](https://leetcode.com/problems/multiply-strings/) | Medium | Positions of digit products |
+| 14 | [Happy Number](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/happy-number) | [202](https://leetcode.com/problems/happy-number/) | Easy | Cycle detection |
+| 15 | [Plus One](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/plus-one) | [66](https://leetcode.com/problems/plus-one/) | Easy | Carry from the right |
+| 16 | [Super Pow](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/super-pow) | [372](https://leetcode.com/problems/super-pow/) | Medium | Modular power digit by digit |
+| 17 | [Count Good Numbers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/count-good-numbers) | [1922](https://leetcode.com/problems/count-good-numbers/) | Medium | Fast power mod 1e9+7 |
+| 18 | [Rectangle Overlap](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/rectangle-overlap) | [836](https://leetcode.com/problems/rectangle-overlap/) | Easy | Intersect the projections |
+| 19 | [Max Points on a Line](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/max-points-on-a-line) | [149](https://leetcode.com/problems/max-points-on-a-line/) | Hard | Hash the reduced slope |
+| 20 | [Excel Sheet Column Title](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/math-matrix/excel-sheet-column-title) | [168](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Base 26 with no zero |
 
 ## Build
 

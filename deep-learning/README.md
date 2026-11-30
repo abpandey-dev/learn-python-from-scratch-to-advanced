@@ -1,6 +1,6 @@
 # Deep Learning & LLMs
 
-14 topics · theory with 75 theory questions · 101 lessons from basics to advanced · 280 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF), computer vision (segmentation, detection, keypoints, Grad-CAM, CLIP), and graph neural networks (GCN, GraphSAGE, GAT, link prediction) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
+15 topics · theory with 82 theory questions · 106 lessons from basics to advanced · 300 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF), computer vision (segmentation, detection, keypoints, Grad-CAM, CLIP), graph neural networks (GCN, GraphSAGE, GAT, link prediction), and distributed training (DDP, FSDP, mixed precision) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/
 
@@ -22,6 +22,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Reinforcement Learning: Bandits to RLHF](#reinforcement-learning-bandits-to-rlhf) — Learning by trial and error: exploration with ε-greedy and UCB, regret, discounted returns, Bellman equations, policy evaluation, value and policy iteration, Monte Carlo, TD(0), Q-learning vs SARSA, replay buffers, policy gradients, advantages and GAE, PPO's clipped objective, and the reward models behind RLHF.
 - [Computer Vision: Segmentation, Detection & Beyond](#computer-vision-segmentation-detection-beyond) — What computer-vision interviews test: segmentation metrics (pixel accuracy, mIoU, Dice), masks, connected components and RLE, preprocessing and augmentation with boxes, YOLO letterboxing, U-Net shapes, receptive fields, dilated convolutions, anchors and box offsets, focal loss, detection mAP, keypoint heatmaps, Grad-CAM and CLIP zero-shot classification.
 - [Graph Neural Networks](#graph-neural-networks) — Learning on networks of users, molecules, transactions and knowledge: adjacency and edge_index formats, GCN normalisation and layers, GraphSAGE and aggregators, graph attention, over-smoothing, k-hop receptive fields, readout and mini-batching, link prediction with Hits@K and MRR, label propagation, PageRank, random walks and skip-gram pairs, the Laplacian, TransE and the Weisfeiler–Lehman test.
+- [Distributed & Efficient Training](#distributed-efficient-training) — Training models too big or too slow for one GPU: memory per parameter, activation checkpointing, data parallelism and gradient all-reduce, ring all-reduce cost, ZeRO and FSDP sharding, tensor and pipeline parallelism, mixed precision with fp16 loss scaling and bf16, learning-rate scaling, MFU and training-time estimates, overlapping communication, scaling efficiency and mixture-of-experts routing.
 
 ## Tensors & Layers
 
@@ -372,6 +373,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [The Graph Laplacian](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/the-graph-laplacian) | Medium | Spectral view of a graph |
 | 19 | [Knowledge-Graph Embeddings (TransE)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/knowledge-graph-embeddings-transe) | Medium | Relations as translations |
 | 20 | [The Weisfeiler–Lehman Test](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/the-weisfeiler-lehman-test) | Hard | The limit of message-passing GNNs |
+
+## Distributed & Efficient Training
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Training Memory per Parameter](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/training-memory-per-parameter) | Easy | Why a 7B model doesn't fit on one GPU |
+| 2 | [Activation Checkpointing](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/activation-checkpointing) | Medium | Trade compute for memory |
+| 3 | [Split a Global Batch Across GPUs](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/split-a-global-batch-across-gpus) | Easy | Data parallel plus gradient accumulation |
+| 4 | [All-Reduce the Gradients](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/all-reduce-the-gradients) | Easy | Every GPU ends with the average |
+| 5 | [Ring All-Reduce Cost](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/ring-all-reduce-cost) | Medium | Why the ring scales |
+| 6 | [ZeRO Memory per GPU](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/zero-memory-per-gpu) | Medium | Shard what data parallel duplicates |
+| 7 | [FSDP Parameter Shards](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/fsdp-parameter-shards) | Easy | Flatten, pad, split evenly |
+| 8 | [Tensor Parallel Matrix Multiply](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/tensor-parallel-matrix-multiply) | Medium | Split the weights, not the batch |
+| 9 | [Pipeline Bubbles](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/pipeline-bubbles) | Easy | Idle time in pipeline parallelism |
+| 10 | [Why fp16 Needs Loss Scaling](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/why-fp16-needs-loss-scaling) | Medium | Tiny gradients underflow |
+| 11 | [Dynamic Loss Scaler](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/dynamic-loss-scaler) | Medium | Back off on overflow, grow when stable |
+| 12 | [bf16 vs fp16](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/bf16-vs-fp16) | Medium | Range or precision? |
+| 13 | [Scale the Learning Rate With the Batch](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/scale-the-learning-rate-with-the-batch) | Easy | Linear scaling plus warm-up |
+| 14 | [Model FLOPs Utilisation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/model-flops-utilisation) | Easy | How much of the hardware you use |
+| 15 | [How Long Will Training Take?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/how-long-will-training-take) | Medium | 6·N·D and a realistic MFU |
+| 16 | [Overlap Communication With Compute](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/overlap-communication-with-compute) | Medium | Bucketed all-reduce in DDP |
+| 17 | [DistributedSampler Shards](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/distributedsampler-shards) | Easy | Which examples each rank sees |
+| 18 | [Scaling Efficiency](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/scaling-efficiency) | Easy | Did more GPUs help? |
+| 19 | [Choose a Parallelism Plan](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/choose-a-parallelism-plan) | Medium | Fit the model, then scale out |
+| 20 | [Mixture-of-Experts Routing](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/distributed-training/mixture-of-experts-routing) | Medium | Top-1 gating and capacity |
 
 ## Build
 

@@ -1,6 +1,6 @@
 # Interview Prep
 
-6 topics · theory with 71 theory questions · 39 lessons from basics to advanced · 120 interview questions · SQL, advanced Python, classic algorithms, statistics, ML system design and concurrency (threads, processes, asyncio), with a step-by-step and an efficient answer for each.
+7 topics · theory with 81 theory questions · 45 lessons from basics to advanced · 140 interview questions · SQL, advanced Python, classic algorithms, statistics, ML system design, concurrency (threads, processes, asyncio) and OS & networking, with a step-by-step and an efficient answer for each.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/
 
@@ -14,6 +14,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Statistics & A/B Testing](#statistics-a-b-testing) — What data-science interviews ask: confidence intervals, z and t tests, sample size, multiple testing, Bayes base rates, Simpson's paradox, and the pandas behind retention, funnels and top-N reports.
 - [ML System Design](#ml-system-design) — How to answer 'design a recommender, fraud or RAG system': a repeatable framework, back-of-envelope sizing, data and label problems, online vs offline metrics, serving trade-offs and monitoring.
 - [Concurrency & Async Python](#concurrency-async-python) — Threads, processes and asyncio, and the bugs that come with them: concurrent vs sequential time, semaphores, Amdahl's law, race conditions, deadlocks and lock ordering, compare-and-swap, read–write locks, barriers, producer–consumer backpressure, scheduling, an event loop built from generators, blocking calls, TaskGroup cancellation, request coalescing and result ordering.
+- [OS & Networking Fundamentals](#os-networking-fundamentals) — The CS-fundamentals round: CPU scheduling, page replacement and Belady's anomaly, address translation and the TLB, the banker's algorithm, memory allocation, disk scheduling, process states and fork(); subnets and longest-prefix routing, the TCP handshake, windows and congestion control, round trips for HTTPS and QUIC, DNS caching, HTTP parsing, checksums and IP fragmentation.
 
 ## SQL for Interviews
 
@@ -164,6 +165,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Detect Races With Locksets](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/detect-races-with-locksets) | Medium | How race detectors think |
 | 19 | [TaskGroup: Cancel on First Failure](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/taskgroup-cancel-on-first-failure) | Medium | Structured concurrency |
 | 20 | [map vs as_completed](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/map-vs-as-completed) | Easy | When do you get each result? |
+
+## OS & Networking Fundamentals
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [FCFS vs Shortest Job First](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/fcfs-vs-shortest-job-first) | Easy | Non-pre-emptive CPU scheduling |
+| 2 | [Page Replacement: FIFO, LRU and Optimal](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/page-replacement-fifo-lru-and-optimal) | Medium | Count page faults |
+| 3 | [Translate a Virtual Address](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/translate-a-virtual-address) | Easy | Page number and offset |
+| 4 | [TLB Hit Ratio and Access Time](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/tlb-hit-ratio-and-access-time) | Medium | Caching address translations |
+| 5 | [Banker's Algorithm](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/bankers-algorithm) | Medium | Is the system in a safe state? |
+| 6 | [First Fit, Best Fit, Worst Fit](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/first-fit-best-fit-worst-fit) | Medium | Contiguous memory allocation |
+| 7 | [Disk Scheduling: FCFS, SSTF and LOOK](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/disk-scheduling-fcfs-sstf-and-look) | Medium | Total head movement |
+| 8 | [Process State Transitions](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/process-state-transitions) | Easy | The five-state model |
+| 9 | [How Many Processes Does fork() Make?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/how-many-processes-does-fork-make) | Easy | Every process runs the rest of the program |
+| 10 | [The Cost of Context Switches](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/the-cost-of-context-switches) | Easy | Time slices vs overhead |
+| 11 | [Subnet Calculator](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/subnet-calculator) | Medium | CIDR in binary |
+| 12 | [Route Lookup: Longest Prefix Match](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/route-lookup-longest-prefix-match) | Medium | How routers choose |
+| 13 | [TCP Handshake and Sequence Numbers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/tcp-handshake-and-sequence-numbers) | Medium | SYN, SYN-ACK, ACK, then data |
+| 14 | [Bandwidth-Delay Product](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/bandwidth-delay-product) | Easy | Why a small window caps throughput |
+| 15 | [TCP Congestion Window](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/tcp-congestion-window) | Medium | Slow start, AIMD and fast recovery |
+| 16 | [Round Trips Before the First Byte](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/round-trips-before-the-first-byte) | Easy | Why HTTP/3 and TLS 1.3 feel faster |
+| 17 | [DNS Resolution With Caching](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/dns-resolution-with-caching) | Medium | Root, TLD, authoritative — or the cache |
+| 18 | [Parse an HTTP Request](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/parse-an-http-request) | Medium | Request line, headers, body |
+| 19 | [The Internet Checksum](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/the-internet-checksum) | Medium | Ones' complement sum |
+| 20 | [IP Fragmentation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/ip-fragmentation) | Medium | Fitting a packet through a small MTU |
 
 ## Build
 

@@ -1,6 +1,6 @@
 # Python for Data Science
 
-14 topics · theory with 87 theory questions · 110 lessons from basics to advanced · 280 practice questions with answers · NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, and causal inference (propensity scores, DiD, IV, uplift) · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.
+15 topics · theory with 93 theory questions · 115 lessons from basics to advanced · 300 practice questions with answers · NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, causal inference (propensity scores, DiD, IV, uplift), and product-sense metric cases · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/
 
@@ -22,6 +22,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Time Series & Forecasting](#time-series-forecasting) — Work with data ordered in time: resampling and missing dates, lags, rolling and exponential averages, trend and seasonality, autocorrelation, baseline and smoothing forecasts, autoregression, honest time-based validation, forecast errors and anomaly flags.
 - [Polars & DuckDB](#polars-duckdb) — The modern, fast way to wrangle data on one machine: Polars expressions, lazy queries, window functions, joins, pivots, rolling windows, strings, nulls, lists and dedupe — and DuckDB SQL straight on your data: HAVING, running totals and LAG, QUALIFY, FILTER, ASOF joins, lists and gap-filled dates. Every answer is also shown in plain Python.
 - [Causal Inference & Uplift](#causal-inference-uplift) — Move from 'these go together' to 'this caused that': Simpson's paradox, potential outcomes, selection bias, CUPED, adjustment for confounders, propensity scores, IPW, matching, balance and overlap, difference-in-differences, instrumental variables, regression discontinuity, and uplift models that decide whom to target.
+- [Product Sense & Metric Cases](#product-sense-metric-cases) — The analytics case interview: 'revenue fell 8%, why?' Decompose a change into drivers, find the segment behind a drop, separate mix shift from rate change, tell global from local and real from broken logging, decide launches with guardrails, spot novelty and cannibalisation, reason about elasticity, payback and market size, define metrics carefully, prioritise with RICE, and avoid ratio and average traps.
 
 ## NumPy Basics
 
@@ -372,6 +373,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Regression Discontinuity](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/regression-discontinuity) | Hard | A jump at the cutoff |
 | 19 | [Uplift by Segment (T-Learner)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/uplift-by-segment-t-learner) | Medium | Target the persuadable, not the sure things |
 | 20 | [Evaluate Uplift With a Qini Curve](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/evaluate-uplift-with-a-qini-curve) | Hard | Did the model rank people well? |
+
+## Product Sense & Metric Cases
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Decompose a Revenue Change](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/decompose-a-revenue-change) | Medium | Which driver moved revenue? |
+| 2 | [Find the Segment Behind a Drop](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/find-the-segment-behind-a-drop) | Easy | Contribution to the change |
+| 3 | [Mix Shift or Rate Change?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/mix-shift-or-rate-change) | Medium | Simpson's paradox in a dashboard |
+| 4 | [Is the Drop Global or Local?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/is-the-drop-global-or-local) | Easy | Everywhere at once points outside |
+| 5 | [Find the Broken App Version](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/find-the-broken-app-version) | Medium | When the data, not the users, changed |
+| 6 | [Launch Decision With Guardrails](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/launch-decision-with-guardrails) | Medium | Ship, don't ship, or keep testing |
+| 7 | [Novelty Effect Check](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/novelty-effect-check) | Easy | Does the lift fade? |
+| 8 | [Cannibalisation: Net Lift](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/cannibalisation-net-lift) | Easy | Did the new feature grow the pie? |
+| 9 | [Price Elasticity](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/price-elasticity) | Medium | Will a price change raise revenue? |
+| 10 | [CAC Payback Period](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/cac-payback-period) | Medium | When does a customer pay back? |
+| 11 | [Size the Market](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/size-the-market) | Easy | A Fermi estimate you can defend |
+| 12 | [How the Definition Changes the Metric](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/how-the-definition-changes-the-metric) | Medium | What counts as 'active'? |
+| 13 | [Prioritise With RICE](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/prioritise-with-rice) | Easy | Reach × Impact × Confidence ÷ Effort |
+| 14 | [Clicks vs Downstream Value](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/clicks-vs-downstream-value) | Medium | Don't optimise the wrong number |
+| 15 | [Ratio of Averages vs Average of Ratios](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/ratio-of-averages-vs-average-of-ratios) | Medium | Which CTR do you report? |
+| 16 | [Can We Hit the Target?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/can-we-hit-the-target) | Easy | Compound growth |
+| 17 | [Which Metric Leads?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/which-metric-leads) | Medium | Find a leading indicator |
+| 18 | [Marketplace Balance](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/marketplace-balance) | Easy | Supply, demand and fill rate |
+| 19 | [Heavy Users Skew the Average](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/heavy-users-skew-the-average) | Easy | Mean, median or trimmed mean? |
+| 20 | [Adjust a Drop for Seasonality](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/adjust-a-drop-for-seasonality) | Medium | Compare with the same week last year |
 
 ## Build
 

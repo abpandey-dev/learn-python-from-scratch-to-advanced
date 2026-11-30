@@ -6,7 +6,7 @@ A complete, interactive path for learning Python: a beginner course from the fir
 
 **Companion course:** [Data Engineering from Scratch to Advanced](https://github.com/abpandey-dev/data-engineering-from-scratch-to-advanced) covers big data (Spark, Airflow, Kafka, lakehouses, dbt, cloud) and has a [SQL IDE](https://abpandey-dev.github.io/data-engineering-from-scratch-to-advanced/ide/sql.html) with automatically checked questions.
 
-## [Teacher's Notebooks](notebooks/) — 115 notebooks · 784 lessons · 2,300 questions
+## [Teacher's Notebooks](notebooks/) — 119 notebooks · 806 lessons · 2,380 questions
 
 Every course below as Jupyter notebooks, explained the way a teacher would. Open any of them in Google Colab with nothing to install. Each has lessons with worked numbers, practice cells that check your answer, hints and two answers hidden until you want them, advice on explaining each answer aloud, and interview questions to practise. **[Start here](notebooks/00_START_HERE.ipynb)**, or see the [full list](notebooks/README.md).
 
@@ -66,7 +66,7 @@ A full course for someone writing their first line of Python. Each topic has a *
 | 12 | Errors, Exceptions & Files | try / except / else / finally, custom exceptions, files, context managers |
 | 13 | Modules, Packages, APIs & JSON | imports, packages, pip and virtual environments, JSON, URLs, status codes, pagination, retries, rate limits, caching |
 
-## [Python for Data Science](data-science/) — 14 topics · 280 practice questions
+## [Python for Data Science](data-science/) — 15 topics · 300 practice questions
 
 The next step after the Python course: the libraries data analysts use every day. Each topic has a **Theory** tab, **Lessons** from basics to advanced, and **20 practice questions**. Every question is answered twice — a **brute-force answer in plain Python** (loops and lists, so you see what the library does for you) and an **optimal answer using the library** — and both can be watched running line by line, with arrays and DataFrames shown as tables and every chart drawn as an image. Chart questions are checked by inspecting the figure (number of bars, titles, labels, colours).
 
@@ -88,6 +88,7 @@ The next step after the Python course: the libraries data analysts use every day
 | 12 | Time Series & Forecasting | resampling, lags, rolling and exponential averages, seasonality, autocorrelation, baselines, smoothing, AR models, walk-forward validation, anomalies |
 | 13 | Polars & DuckDB | Polars expressions, lazy queries, window functions with `over`, joins and anti joins, pivot, rolling, strings, explode; DuckDB SQL on DataFrames, HAVING, running totals and LAG, QUALIFY, FILTER, ASOF joins, gap-filled dates |
 | 14 | Causal Inference & Uplift | Simpson's paradox, potential outcomes and selection bias, CUPED, experiment CIs, stratification, the do-operator, regression adjustment, propensity scores, IPW, matching, balance, overlap, difference-in-differences, parallel trends, IV and 2SLS, regression discontinuity, uplift and Qini curves |
+| 15 | Product Sense & Metric Cases | revenue driver decomposition, segment contribution, mix shift vs rate, global vs local drops, broken tracking, launch decisions with guardrails, novelty, cannibalisation, elasticity, CAC payback, market sizing, metric definitions, RICE, Goodhart, ratio metrics, leading indicators, marketplaces, seasonality |
 
 The IDE loads NumPy, pandas, Matplotlib and Seaborn automatically when your code imports them, shows the charts you draw, and checks data-science answers too.
 
@@ -133,7 +134,7 @@ Learn how machine learning works by building every algorithm yourself, then usin
 | 13 | MLOps: Deploying & Monitoring Models | experiment tracking, model registry, data gates, serialisation, request validation, canary and shadow releases, latency, point-in-time joins, PSI and KS drift, retraining |
 | 14 | Applied ML: Features, Anomalies, Text & Vision | one-hot and target encoding, date features, feature filtering, leakage, z-score/IQR/MAD/k-NN anomalies and how to score them, t-SNE trustworthiness, bag of words, Naive Bayes text classification, bigrams, BIO tagging and entity F1, IoU, non-max suppression, detection matching, transfer learning |
 
-## [Deep Learning & LLMs](deep-learning/) — 14 topics · 280 practice questions
+## [Deep Learning & LLMs](deep-learning/) — 15 topics · 300 practice questions
 
 See inside modern AI by building it, then learn to build real products with it. Each topic has a **Theory** tab, **detailed lessons** that work real numbers by hand and explain why, and **20 practice questions**, each answered **step by step** in plain Python and again **the efficient way**, both of which you can watch run line by line. Everything you can run works in the browser with NumPy. PyTorch and Claude API code appears in the lessons as text, because neither can run in the browser IDE.
 
@@ -155,6 +156,7 @@ See inside modern AI by building it, then learn to build real products with it. 
 | 12 | Reinforcement Learning: Bandits to RLHF | ε-greedy, incremental values, UCB1, regret, discounted returns, returns-to-go, policy evaluation, value and policy iteration, Q from V, Monte Carlo, TD(0), Q-learning, SARSA vs Q-learning, replay buffers, policy gradients, advantages, GAE, PPO clipping, RLHF reward models |
 | 13 | Computer Vision: Segmentation, Detection & Beyond | pixel accuracy and mIoU, Dice loss, class weights, connected components, mask boxes, RLE, normalisation, flipping boxes, YOLO letterboxing, bilinear upsampling, U-Net shapes, receptive fields, dilated convolution, anchors, box offsets, focal loss, detection AP, keypoint heatmaps, Grad-CAM, CLIP zero-shot |
 | 14 | Graph Neural Networks | adjacency and edge_index, GCN normalisation and layers, GraphSAGE, sum/mean/max aggregation, GAT attention, over-smoothing, k-hop neighbourhoods, readout, mini-batching, link scores, Hits@K and MRR, label propagation, PageRank, random walks, skip-gram pairs, the Laplacian, TransE, Weisfeiler–Lehman |
+| 15 | Distributed & Efficient Training | memory per parameter, activation checkpointing, DDP and all-reduce, ring cost, ZeRO and FSDP, tensor and pipeline parallelism, fp16 loss scaling, bf16, LR scaling, MFU, training time, communication overlap, MoE routing |
 
 ## [AI Engineering](ai-engineering/) — 10 topics · 200 practice questions
 
@@ -212,7 +214,7 @@ The tools every engineering job assumes on day one, and that take-home assignmen
 | 7 | Docker & Containers | image references, layer caching, multi-stage builds, .dockerignore, Dockerfile linting, compose order and variables, restart policies, volumes, Kubernetes QoS and probes |
 | 8 | CI/CD With GitHub Actions | matrices, job graphs, path filters, caching, concurrency, step conditions, check status, workflow validation, sharding, changelogs, environments, DORA, least privilege |
 
-## [Interview Prep](interview/) — 6 topics · 120 practice questions
+## [Interview Prep](interview/) — 7 topics · 140 practice questions
 
 The interview topics the other courses leave out. Each topic has a **Theory** tab, detailed **lessons** with worked examples, and **20 practice questions**, each answered step by step and again the efficient way.
 
@@ -226,6 +228,7 @@ The interview topics the other courses leave out. Each topic has a **Theory** ta
 | 4 | Statistics & A/B Testing | confidence intervals, z and t tests, sample size, peeking, Bayes, Simpson's paradox, funnels and retention |
 | 5 | ML System Design | a design framework, sizing, leakage, calibration, recommender, fraud and LLM assistant walkthroughs, rollout |
 | 6 | Concurrency & Async Python | threads vs processes vs asyncio, the GIL, semaphores, Amdahl's law, race conditions, deadlocks and lock ordering, compare-and-swap, read–write locks, barriers, backpressure, scheduling, an event loop from generators, blocking calls, TaskGroup, request coalescing |
+| 7 | OS & Networking Fundamentals | FCFS vs SJF, page replacement and Belady's anomaly, address translation, TLB, banker's algorithm, memory allocation, disk scheduling, process states, fork(); subnets, longest-prefix routing, TCP handshake, bandwidth-delay product, congestion control, HTTPS/QUIC round trips, DNS caching, HTTP parsing, checksums, fragmentation |
 
 ## [Behavioural Interviews](behavioural/) — a guide, 66 questions and a practice drill
 
@@ -233,9 +236,9 @@ The rounds that often decide the offer and the level. What interviewers score, t
 
 **Open it:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/behavioural/ · [Read on GitHub](behavioural/README.md)
 
-## [DSA Interview Handbook](handbook/) — 15 topics · 300 questions
+## [DSA Interview Handbook](handbook/) — 16 topics · 320 questions
 
-The 15 core DSA topics. Each topic has a **Theory** tab (definition, types, operations and their cost, pros and cons, applications, comparisons, and theory questions with model answers), a **Lessons** tab that teaches it from scratch to advanced in 5–8 short animated lessons, a one-card **Quick reference**, and the **top 20 most-asked interview questions**. Each question has a brute-force solution, the optimal solution, time and space complexity, and a step-by-step animation of the optimal code running. Search by title, LeetCode number or pattern.
+The 16 core DSA topics. Each topic has a **Theory** tab (definition, types, operations and their cost, pros and cons, applications, comparisons, and theory questions with model answers), a **Lessons** tab that teaches it from scratch to advanced in 5–8 short animated lessons, a one-card **Quick reference**, and the **top 20 most-asked interview questions**. Each question has a brute-force solution, the optimal solution, time and space complexity, and a step-by-step animation of the optimal code running. Search by title, LeetCode number or pattern.
 
 **Open it:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/ · [Full question list](handbook/README.md)
 
@@ -256,6 +259,7 @@ The 15 core DSA topics. Each topic has a **Theory** tab (definition, types, oper
 | 13 | Tries | prefix trees, autocomplete, Word Search II, binary XOR tries |
 | 14 | Bit Manipulation | XOR tricks, n & (n − 1), masks, prefix XOR |
 | 15 | Sorting | insertion, merge, quick and heap sort, quickselect, counting and radix sort, stability, custom comparators, counting inversions |
+| 16 | Math & Matrix | spiral and diagonal walks, in-place grids, rotation, sieve, GCD, fast power and modular arithmetic, big-number strings, cycle detection, slopes and rectangles |
 
 ## Lessons
 

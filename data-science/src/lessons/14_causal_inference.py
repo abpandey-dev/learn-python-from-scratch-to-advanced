@@ -43,6 +43,19 @@ ate = np.average(y[t == 1], weights=w[t == 1]) - np.average(y[t == 0], weights=w
 """, practice=["Estimate Propensity Scores", "Inverse Propensity Weighting", "Propensity Score Matching", "Check Covariate Balance", "Check Overlap (Positivity)"])
 
 
+LESSON("Advanced", "Natural experiments: DiD, IV and RDD", """
+<p>When confounders aren't all measured, look for a situation that acts like an experiment:</p>
+<table>
+<tr><th>Design</th><th>Idea</th><th>Key assumption</th></tr>
+<tr><td>Difference-in-differences</td><td>compare the change in a treated group with the change in a control group</td><td>parallel trends without treatment (check the pre-period)</td></tr>
+<tr><td>Instrumental variables</td><td>use something that shifts the treatment but affects the outcome only through it (a randomised nudge, distance, a lottery)</td><td>relevance, and the exclusion restriction</td></tr>
+<tr><td>Regression discontinuity</td><td>compare people just either side of a cutoff (score ≥ 50 gets the scholarship)</td><td>nobody can precisely sort around the cutoff</td></tr>
+<tr><td>Synthetic control</td><td>build a weighted mix of untreated regions that tracks the treated one before launch</td><td>a good pre-period fit</td></tr>
+</table>
+<p>IV estimates the <b>LATE</b>: the effect for people whose treatment the instrument actually changed (the compliers).</p>
+""", practice=["Difference-in-Differences", "Test Parallel Pre-Trends", "DiD as a Regression", "Instrumental Variables: the Wald Estimator", "IV vs OLS With a Hidden Confounder", "Regression Discontinuity"])
+
+
 @LD
 def did_picture():
     years = np.arange(2019, 2025)
@@ -56,19 +69,6 @@ def did_picture():
     ax.set_title("Difference-in-differences: the gap beyond the shared trend")
     ax.legend(fontsize=8)
     fig.tight_layout()
-
-
-LESSON("Advanced", "Natural experiments: DiD, IV and RDD", """
-<p>When confounders aren't all measured, look for a situation that acts like an experiment:</p>
-<table>
-<tr><th>Design</th><th>Idea</th><th>Key assumption</th></tr>
-<tr><td>Difference-in-differences</td><td>compare the change in a treated group with the change in a control group</td><td>parallel trends without treatment (check the pre-period)</td></tr>
-<tr><td>Instrumental variables</td><td>use something that shifts the treatment but affects the outcome only through it (a randomised nudge, distance, a lottery)</td><td>relevance, and the exclusion restriction</td></tr>
-<tr><td>Regression discontinuity</td><td>compare people just either side of a cutoff (score ≥ 50 gets the scholarship)</td><td>nobody can precisely sort around the cutoff</td></tr>
-<tr><td>Synthetic control</td><td>build a weighted mix of untreated regions that tracks the treated one before launch</td><td>a good pre-period fit</td></tr>
-</table>
-<p>IV estimates the <b>LATE</b>: the effect for people whose treatment the instrument actually changed (the compliers).</p>
-""", practice=["Difference-in-Differences", "Test Parallel Pre-Trends", "DiD as a Regression", "Instrumental Variables: the Wald Estimator", "IV vs OLS With a Hidden Confounder", "Regression Discontinuity"])
 
 
 LESSON("Advanced", "Uplift modelling: whom to target", """

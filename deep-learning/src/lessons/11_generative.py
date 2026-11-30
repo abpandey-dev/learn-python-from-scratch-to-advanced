@@ -32,6 +32,16 @@ LESSON("Core", "Generative adversarial networks", """
 """, practice=["GAN Losses", "Why the Generator Uses −log D", "Detect Mode Collapse", "The Best Possible Discriminator"])
 
 
+LESSON("Core", "Diffusion models", """
+<p><b>Forward process:</b> add a little Gaussian noise at each of T steps until only noise remains; thanks to the maths you can jump straight to any step with x_t = √ᾱ_t·x₀ + √(1−ᾱ_t)·ε. <b>Training:</b> pick a random t, noise the image, and train a U-Net or transformer to predict the noise ε. <b>Sampling:</b> start from pure noise and remove predicted noise step by step (DDPM, ~1,000 steps), or jump with DDIM and modern samplers (20–50 steps).</p>
+<p><b>Text-to-image</b> conditions the denoiser on a text embedding and uses <b>classifier-free guidance</b> to follow the prompt more strongly. <b>Latent diffusion</b> (Stable Diffusion) runs all of this on an autoencoder's small latent instead of pixels — about 64× less compute.</p>
+<pre><code class="py">from diffusers import StableDiffusionPipeline, DPMSolverMultistepScheduler
+pipe = StableDiffusionPipeline.from_pretrained("stabilityai/stable-diffusion-2-1").to("cuda")
+pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config)
+image = pipe("a watercolour of Pune at sunset", num_inference_steps=25, guidance_scale=7.5).images[0]</code></pre>
+""", practice=["A Diffusion Noise Schedule", "Jump Straight to Step t", "Predict the Clean Image From Predicted Noise", "One DDPM Sampling Step", "A Deterministic DDIM Step", "Classifier-Free Guidance", "Linear vs Cosine Schedules", "Why Stable Diffusion Works in Latent Space"])
+
+
 @LD
 def noise_picture():
     rng = np.random.default_rng(0)
@@ -43,15 +53,6 @@ def noise_picture():
         ax.set_title(f"t = {t}"); ax.set_xticks([])
     fig.suptitle("Forward diffusion: a signal dissolving into noise", fontsize=9)
 
-
-LESSON("Core", "Diffusion models", """
-<p><b>Forward process:</b> add a little Gaussian noise at each of T steps until only noise remains; thanks to the maths you can jump straight to any step with x_t = √ᾱ_t·x₀ + √(1−ᾱ_t)·ε. <b>Training:</b> pick a random t, noise the image, and train a U-Net or transformer to predict the noise ε. <b>Sampling:</b> start from pure noise and remove predicted noise step by step (DDPM, ~1,000 steps), or jump with DDIM and modern samplers (20–50 steps).</p>
-<p><b>Text-to-image</b> conditions the denoiser on a text embedding and uses <b>classifier-free guidance</b> to follow the prompt more strongly. <b>Latent diffusion</b> (Stable Diffusion) runs all of this on an autoencoder's small latent instead of pixels — about 64× less compute.</p>
-<pre><code class="py">from diffusers import StableDiffusionPipeline, DPMSolverMultistepScheduler
-pipe = StableDiffusionPipeline.from_pretrained("stabilityai/stable-diffusion-2-1").to("cuda")
-pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config)
-image = pipe("a watercolour of Pune at sunset", num_inference_steps=25, guidance_scale=7.5).images[0]</code></pre>
-""", practice=["A Diffusion Noise Schedule", "Jump Straight to Step t", "Predict the Clean Image From Predicted Noise", "One DDPM Sampling Step", "A Deterministic DDIM Step", "Classifier-Free Guidance", "Linear vs Cosine Schedules", "Why Stable Diffusion Works in Latent Space"])
 
 LESSON("Advanced", "Evaluating generative models", """
 <p>There's no single right answer to compare with, so evaluation combines:</p>

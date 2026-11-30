@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**113 notebooks · 772 lessons · 2260 practice questions.**
+**114 notebooks · 778 lessons · 2280 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -138,7 +138,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Interview Prep
 
-5 notebooks · 33 lessons · 100 questions
+6 notebooks · 39 lessons · 120 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -147,6 +147,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 3 | [Classic Algorithms](07-interview-prep/03_dsa-classics.ipynb) | 8 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/03_dsa-classics.ipynb) |
 | 4 | [Statistics & A/B Testing](07-interview-prep/04_stats-ab.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/04_stats-ab.ipynb) |
 | 5 | [ML System Design](07-interview-prep/05_ml-system-design.ipynb) | 8 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/05_ml-system-design.ipynb) |
+| 6 | [Concurrency & Async Python](07-interview-prep/06_concurrency.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/06_concurrency.ipynb) |
 
 ## AI Engineering
 

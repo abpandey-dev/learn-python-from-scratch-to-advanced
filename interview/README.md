@@ -1,6 +1,6 @@
 # Interview Prep
 
-5 topics · theory with 61 theory questions · 33 lessons from basics to advanced · 100 interview questions · SQL, advanced Python, classic algorithms, statistics and ML system design, with a step-by-step and an efficient answer for each.
+6 topics · theory with 71 theory questions · 39 lessons from basics to advanced · 120 interview questions · SQL, advanced Python, classic algorithms, statistics, ML system design and concurrency (threads, processes, asyncio), with a step-by-step and an efficient answer for each.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/
 
@@ -13,6 +13,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Classic Algorithms](#classic-algorithms) — The algorithms interviewers ask you to write from memory: sorting, inversions, KMP, Rabin-Karp, union-find, Fenwick and segment trees, shortest paths, knapsack, topological order and designing data structures.
 - [Statistics & A/B Testing](#statistics-a-b-testing) — What data-science interviews ask: confidence intervals, z and t tests, sample size, multiple testing, Bayes base rates, Simpson's paradox, and the pandas behind retention, funnels and top-N reports.
 - [ML System Design](#ml-system-design) — How to answer 'design a recommender, fraud or RAG system': a repeatable framework, back-of-envelope sizing, data and label problems, online vs offline metrics, serving trade-offs and monitoring.
+- [Concurrency & Async Python](#concurrency-async-python) — Threads, processes and asyncio, and the bugs that come with them: concurrent vs sequential time, semaphores, Amdahl's law, race conditions, deadlocks and lock ordering, compare-and-swap, read–write locks, barriers, producer–consumer backpressure, scheduling, an event loop built from generators, blocking calls, TaskGroup cancellation, request coalescing and result ordering.
 
 ## SQL for Interviews
 
@@ -138,6 +139,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Batch or Real Time?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/ml-system-design/batch-or-real-time) | Medium | A cost and freshness call |
 | 19 | [RAG Assistant Budget](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/ml-system-design/rag-assistant-budget) | Easy | An LLM system design staple |
 | 20 | [Position Bias Correction](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/ml-system-design/position-bias-correction) | Medium | Clicks depend on where it was shown |
+
+## Concurrency & Async Python
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Sequential vs Concurrent Waiting](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/sequential-vs-concurrent-waiting) | Easy | Why async helps I/O |
+| 2 | [Limit Concurrency With a Semaphore](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/limit-concurrency-with-a-semaphore) | Medium | At most k at once |
+| 3 | [Amdahl's Law](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/amdahls-law) | Easy | Why 64 cores don't give 64× |
+| 4 | [How Often Does the Race Bite?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/how-often-does-the-race-bite) | Medium | counter += 1 is not atomic |
+| 5 | [Find Deadlocked Threads](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/find-deadlocked-threads) | Medium | Cycles in the wait-for graph |
+| 6 | [Lock Ordering for Bank Transfers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/lock-ordering-for-bank-transfers) | Easy | Always lock the lower id first |
+| 7 | [Producer–Consumer With a Bounded Queue](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/producer-consumer-with-a-bounded-queue) | Medium | Backpressure |
+| 8 | [Barrier Phases and Stragglers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/barrier-phases-and-stragglers) | Easy | Everyone waits for the slowest |
+| 9 | [Find the Pipeline Bottleneck](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/find-the-pipeline-bottleneck) | Easy | Throughput is set by the slowest stage |
+| 10 | [Read–Write Lock Timeline](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/read-write-lock-timeline) | Medium | Readers share, writers are alone |
+| 11 | [Schedule Dependent Tasks on k Workers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/schedule-dependent-tasks-on-k-workers) | Hard | A thread pool meets a DAG |
+| 12 | [Build an Event Loop](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/build-an-event-loop) | Hard | What asyncio does underneath |
+| 13 | [One Blocking Call Stalls the Loop](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/one-blocking-call-stalls-the-loop) | Hard | time.sleep inside async code |
+| 14 | [Round-Robin Scheduling](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/round-robin-scheduling) | Medium | How an OS shares one CPU |
+| 15 | [Compare-and-Swap Retries](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/compare-and-swap-retries) | Medium | Lock-free counters |
+| 16 | [Parallel Word Count: Map Then Reduce](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/parallel-word-count-map-then-reduce) | Easy | Split work across processes |
+| 17 | [Coalesce Duplicate Requests](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/coalesce-duplicate-requests) | Medium | singleflight for expensive calls |
+| 18 | [Detect Races With Locksets](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/detect-races-with-locksets) | Medium | How race detectors think |
+| 19 | [TaskGroup: Cancel on First Failure](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/taskgroup-cancel-on-first-failure) | Medium | Structured concurrency |
+| 20 | [map vs as_completed](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/concurrency/map-vs-as-completed) | Easy | When do you get each result? |
 
 ## Build
 

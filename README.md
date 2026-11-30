@@ -6,7 +6,7 @@ A complete, interactive path for learning Python: a beginner course from the fir
 
 **Companion course:** [Data Engineering from Scratch to Advanced](https://github.com/abpandey-dev/data-engineering-from-scratch-to-advanced) covers big data (Spark, Airflow, Kafka, lakehouses, dbt, cloud) and has a [SQL IDE](https://abpandey-dev.github.io/data-engineering-from-scratch-to-advanced/ide/sql.html) with automatically checked questions.
 
-## [Teacher's Notebooks](notebooks/) — 113 notebooks · 772 lessons · 2,260 questions
+## [Teacher's Notebooks](notebooks/) — 114 notebooks · 778 lessons · 2,280 questions
 
 Every course below as Jupyter notebooks, explained the way a teacher would. Open any of them in Google Colab with nothing to install. Each has lessons with worked numbers, practice cells that check your answer, hints and two answers hidden until you want them, advice on explaining each answer aloud, and interview questions to practise. **[Start here](notebooks/00_START_HERE.ipynb)**, or see the [full list](notebooks/README.md).
 
@@ -211,7 +211,7 @@ The tools every engineering job assumes on day one, and that take-home assignmen
 | 7 | Docker & Containers | image references, layer caching, multi-stage builds, .dockerignore, Dockerfile linting, compose order and variables, restart policies, volumes, Kubernetes QoS and probes |
 | 8 | CI/CD With GitHub Actions | matrices, job graphs, path filters, caching, concurrency, step conditions, check status, workflow validation, sharding, changelogs, environments, DORA, least privilege |
 
-## [Interview Prep](interview/) — 5 topics · 100 practice questions
+## [Interview Prep](interview/) — 6 topics · 120 practice questions
 
 The interview topics the other courses leave out. Each topic has a **Theory** tab, detailed **lessons** with worked examples, and **20 practice questions**, each answered step by step and again the efficient way.
 
@@ -224,6 +224,7 @@ The interview topics the other courses leave out. Each topic has a **Theory** ta
 | 3 | Classic Algorithms | sorting, inversions, KMP, union-find, Fenwick and segment trees, LFU cache, shortest paths, knapsack |
 | 4 | Statistics & A/B Testing | confidence intervals, z and t tests, sample size, peeking, Bayes, Simpson's paradox, funnels and retention |
 | 5 | ML System Design | a design framework, sizing, leakage, calibration, recommender, fraud and LLM assistant walkthroughs, rollout |
+| 6 | Concurrency & Async Python | threads vs processes vs asyncio, the GIL, semaphores, Amdahl's law, race conditions, deadlocks and lock ordering, compare-and-swap, read–write locks, barriers, backpressure, scheduling, an event loop from generators, blocking calls, TaskGroup, request coalescing |
 
 ## [Behavioural Interviews](behavioural/) — a guide, 66 questions and a practice drill
 

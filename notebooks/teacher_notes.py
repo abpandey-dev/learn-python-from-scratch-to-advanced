@@ -98,6 +98,7 @@ NOTES = {
  "dsa-classics": ("These are the tools inside the tools. You'll rarely write them at work, but writing them shows you understand trade-offs.", "Writing them without help, knowing the costs and worst cases, and combining structures in design questions."),
  "stats-ab": ("Statistics asks one honest question: could this just be luck? An A/B test is that question, with money attached.", "Defining a p-value correctly, sample size, peeking, base rates, and turning a question into pandas."),
  "ml-system-design": ("There's no single right design. You're being judged on how you frame the problem, weigh trade-offs and plan for failure.", "A clear structure, labels and leakage, sizing, offline vs online metrics, and what happens when things go wrong."),
+ "concurrency": ("asyncio is one waiter serving many tables: while one order cooks, they take the next. Threads are several waiters sharing one till (the GIL). Processes are separate restaurants.", "When to use threads vs processes vs asyncio, the GIL, race conditions and locks, the four deadlock conditions and lock ordering, semaphores and backpressure, never blocking the event loop, TaskGroup vs gather, and how an event loop schedules coroutines."),
 },
 "ai-engineering": {
  "mcp": ("MCP is a universal power socket for AI: build a plug (server) once for a system, and every AI app with the socket can use it.", "JSON-RPC message shapes, the initialize handshake, tools vs resources vs prompts, stdio vs HTTP, isError results, and MCP security."),

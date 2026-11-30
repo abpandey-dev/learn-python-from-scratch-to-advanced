@@ -1,0 +1,8 @@
+app/model.joblib
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform.tfvars
+__pycache__/
+.pytest_cache/

@@ -29,6 +29,10 @@ Turn the courses into portfolio work. Each project is a notebook (open it in Col
 | 9 | Multi-Agent Support Analyst over an MCP Server | AI Engineer | your own MCP server (JSON-RPC, tools/list, tools/call), orchestrator, research, writer and reviewer agents, citations, tracing, Claude tool use |
 | 10 | Fine-Tune With LoRA: Adapt a Model to a New Domain | AI / ML Engineer | data cleaning and leakage, LoRA from scratch, full fine-tuning comparison, forgetting, adapter merging, rank sweep, QLoRA with PEFT/TRL |
 
+## [Cloud Deploy Lab](deploy-lab/) — ship a model API to AWS
+
+The step most portfolios skip. Take the churn model, wrap it in a tested FastAPI service, package it as a container, and run it on **AWS Lambda** behind an HTTPS URL — infrastructure in **Terraform**, deploys from **GitHub Actions** with OIDC (no stored AWS keys), JSON logs in CloudWatch, a 1 USD budget alarm and a clean `terraform destroy`. Nine steps with checkpoints, a troubleshooting table, resume bullets and interview questions. A [check workflow](.github/workflows/deploy-lab-check.yml) builds the real image and invokes it through the Lambda emulator on every change, so everything up to your own AWS account is tested. **[Start the lab](deploy-lab/README.md)**
+
 ## [Python IDE](ide/) — write and run Python in the browser
 
 **Open it:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ide/

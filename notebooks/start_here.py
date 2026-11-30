@@ -171,6 +171,7 @@ Tell each one with **STAR**:
 - [ ] Do at least 2 mock interviews with a real person, out loud.
 - [ ] Prepare your "tell me about yourself", in under 2 minutes.
 - [ ] Be ready to discuss every line of your resume and your projects.
+- [ ] Deploy at least one project to the cloud yourself — the [Cloud Deploy Lab](https://github.com/abpandey-dev/learn-python-from-scratch-to-advanced/tree/main/deploy-lab) walks you through it.
 - [ ] Prepare 3 real questions to ask them.
 - [ ] Test your audio, video and editor, and sleep well the night before.
 

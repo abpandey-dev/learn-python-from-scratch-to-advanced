@@ -1,0 +1,66 @@
+# Copy to .github/workflows/deploy.yml in YOUR repository (where deploy-lab/ is at the root).
+# Set repository variables (Settings → Secrets and variables → Actions → Variables):
+#   AWS_DEPLOY_ROLE_ARN = output github_deploy_role_arn from Terraform
+#   FUNCTION_URL        = output function_url from Terraform
+# No AWS keys are stored anywhere: GitHub proves its identity to AWS with OIDC.
+name: deploy-churn-api
+
+on:
+  push:
+    branches: [main]
+    paths: ["deploy-lab/**"]
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # needed for OIDC
+  contents: read
+
+env:
+  AWS_REGION: ap-south-1
+  ECR_REPOSITORY: churn-api
+  FUNCTION_NAME: churn-api
+
+concurrency:
+  group: deploy-churn-api
+  cancel-in-progress: false   # never cancel a deploy halfway
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: deploy-lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: python train.py && pytest -q
+
+  deploy:
+    needs: test
+    if: vars.AWS_DEPLOY_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - name: Build and push the image, tagged with the commit
+        env:
+          IMAGE: ${{ steps.ecr.outputs.registry }}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
+        run: |
+          docker build --platform linux/amd64 --provenance=false -t "$IMAGE" deploy-lab
+          docker push "$IMAGE"
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+      - name: Point the function at the new image
+        run: |
+          aws lambda update-function-code --function-name "$FUNCTION_NAME" --image-uri "$IMAGE" > /dev/null
+          aws lambda wait function-updated --function-name "$FUNCTION_NAME"
+      - name: Smoke test the live API
+        run: cd deploy-lab/scripts && python3 smoke_test.py "${{ vars.FUNCTION_URL }}"

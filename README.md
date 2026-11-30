@@ -1,12 +1,12 @@
 # Learn Python: From Scratch to Advanced
 
-A complete, interactive path for learning Python: a beginner course from the first line of code, Python for data science (NumPy, pandas, Matplotlib, Seaborn, statistics, SQL, hypothesis testing, business KPIs, time series, Polars and DuckDB), the math behind data science and machine learning, machine learning from scratch, deep learning, LLMs and generative models, AI engineering (MCP, agents, context engineering, evals, fine-tuning, serving, vector databases, LangChain and LlamaIndex), system design (caching, sharding, queues, rate limiting, chat, feeds), an engineering toolbox (Git, pytest, linting and type hints, packaging, Linux, logging, Docker, CI/CD), interview prep, behavioural interview prep, a DSA interview handbook, teacher-style Jupyter notebooks, and an in-browser IDE. Every lesson and answer can be watched running line by line, with the data drawn as pictures and a plain-English explanation of each step.
+A complete, interactive path for learning Python: a beginner course from the first line of code, Python for data science (NumPy, pandas, Matplotlib, Seaborn, statistics, SQL, hypothesis testing, business KPIs, time series, Polars and DuckDB), the math behind data science and machine learning, machine learning from scratch, deep learning, LLMs, generative models and reinforcement learning, AI engineering (MCP, agents, context engineering, evals, fine-tuning, serving, vector databases, LangChain and LlamaIndex), system design (caching, sharding, queues, rate limiting, chat, feeds), an engineering toolbox (Git, pytest, linting and type hints, packaging, Linux, logging, Docker, CI/CD), interview prep, behavioural interview prep, a DSA interview handbook, teacher-style Jupyter notebooks, and an in-browser IDE. Every lesson and answer can be watched running line by line, with the data drawn as pictures and a plain-English explanation of each step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/
 
 **Companion course:** [Data Engineering from Scratch to Advanced](https://github.com/abpandey-dev/data-engineering-from-scratch-to-advanced) covers big data (Spark, Airflow, Kafka, lakehouses, dbt, cloud) and has a [SQL IDE](https://abpandey-dev.github.io/data-engineering-from-scratch-to-advanced/ide/sql.html) with automatically checked questions.
 
-## [Teacher's Notebooks](notebooks/) — 108 notebooks · 746 lessons · 2,160 questions
+## [Teacher's Notebooks](notebooks/) — 109 notebooks · 751 lessons · 2,180 questions
 
 Every course below as Jupyter notebooks, explained the way a teacher would. Open any of them in Google Colab with nothing to install. Each has lessons with worked numbers, practice cells that check your answer, hints and two answers hidden until you want them, advice on explaining each answer aloud, and interview questions to practise. **[Start here](notebooks/00_START_HERE.ipynb)**, or see the [full list](notebooks/README.md).
 
@@ -132,7 +132,7 @@ Learn how machine learning works by building every algorithm yourself, then usin
 | 13 | MLOps: Deploying & Monitoring Models | experiment tracking, model registry, data gates, serialisation, request validation, canary and shadow releases, latency, point-in-time joins, PSI and KS drift, retraining |
 | 14 | Applied ML: Features, Anomalies, Text & Vision | one-hot and target encoding, date features, feature filtering, leakage, z-score/IQR/MAD/k-NN anomalies and how to score them, t-SNE trustworthiness, bag of words, Naive Bayes text classification, bigrams, BIO tagging and entity F1, IoU, non-max suppression, detection matching, transfer learning |
 
-## [Deep Learning & LLMs](deep-learning/) — 11 topics · 220 practice questions
+## [Deep Learning & LLMs](deep-learning/) — 12 topics · 240 practice questions
 
 See inside modern AI by building it, then learn to build real products with it. Each topic has a **Theory** tab, **detailed lessons** that work real numbers by hand and explain why, and **20 practice questions**, each answered **step by step** in plain Python and again **the efficient way**, both of which you can watch run line by line. Everything you can run works in the browser with NumPy. PyTorch and Claude API code appears in the lessons as text, because neither can run in the browser IDE.
 
@@ -151,6 +151,7 @@ See inside modern AI by building it, then learn to build real products with it. 
 | 9 | RAG & Retrieval | chunking, BM25, vector search, approximate indexes, fusion, MMR, re-ranking, recall, MRR, nDCG |
 | 10 | Agents, Evals & Production | agent loops, guard rails, evaluation, fair comparison, latency, cost, safety, quantisation, LoRA, drift |
 | 11 | Generative Models: Autoencoders, VAEs, GANs & Diffusion | autoencoders and anomaly scores, transposed convolutions, reparameterisation, KL and β-VAE, slerp, GAN losses and vanishing gradients, mode collapse, the optimal discriminator, noise schedules, the forward jump, DDPM and DDIM steps, classifier-free guidance, FID, latent diffusion |
+| 12 | Reinforcement Learning: Bandits to RLHF | ε-greedy, incremental values, UCB1, regret, discounted returns, returns-to-go, policy evaluation, value and policy iteration, Q from V, Monte Carlo, TD(0), Q-learning, SARSA vs Q-learning, replay buffers, policy gradients, advantages, GAE, PPO clipping, RLHF reward models |
 
 ## [AI Engineering](ai-engineering/) — 10 topics · 200 practice questions
 

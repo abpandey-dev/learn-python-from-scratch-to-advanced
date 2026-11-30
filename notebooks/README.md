@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**108 notebooks · 746 lessons · 2160 practice questions.**
+**109 notebooks · 751 lessons · 2180 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -94,7 +94,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Deep Learning & LLMs
 
-11 notebooks · 86 lessons · 220 questions
+12 notebooks · 91 lessons · 240 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -109,6 +109,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 9 | [RAG & Retrieval](05-deep-learning-llms/09_rag.ipynb) | 9 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/09_rag.ipynb) |
 | 10 | [Agents, Evals & Production](05-deep-learning-llms/10_agents-production.ipynb) | 10 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/10_agents-production.ipynb) |
 | 11 | [Generative Models: Autoencoders, VAEs, GANs & Diffusion](05-deep-learning-llms/11_generative.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/11_generative.ipynb) |
+| 12 | [Reinforcement Learning: Bandits to RLHF](05-deep-learning-llms/12_reinforcement.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/12_reinforcement.ipynb) |
 
 ## DSA Interview Handbook
 

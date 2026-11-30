@@ -1,6 +1,6 @@
 # Deep Learning & LLMs
 
-11 topics · theory with 57 theory questions · 86 lessons from basics to advanced · 220 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, and generative models (autoencoders, VAEs, GANs, diffusion) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
+12 topics · theory with 63 theory questions · 91 lessons from basics to advanced · 240 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), and reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/
 
@@ -19,6 +19,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [RAG & Retrieval](#rag-retrieval) — Answering from your own documents: chunking, TF-IDF and BM25, vector search, approximate indexes, fusion, MMR, re-ranking, citations and measuring retrieval with recall, MRR and nDCG.
 - [Agents, Evals & Production](#agents-evals-production) — Taking LLMs to production: agent loops and their guard rails, evaluation metrics and comparing models fairly, latency, cost, rate limiting, safety checks, quantisation, fine-tuning and monitoring drift.
 - [Generative Models: Autoencoders, VAEs, GANs & Diffusion](#generative-models-autoencoders-vaes-gans-diffusion) — How models create new images, audio and data: autoencoders and reconstruction error, transposed convolutions, the VAE's reparameterisation trick, KL term and latent interpolation, GAN losses, vanishing gradients, mode collapse and the optimal discriminator, and diffusion — noise schedules, the forward jump, predicting noise, DDPM and DDIM steps, classifier-free guidance — plus FID and why Stable Diffusion works in a latent space.
+- [Reinforcement Learning: Bandits to RLHF](#reinforcement-learning-bandits-to-rlhf) — Learning by trial and error: exploration with ε-greedy and UCB, regret, discounted returns, Bellman equations, policy evaluation, value and policy iteration, Monte Carlo, TD(0), Q-learning vs SARSA, replay buffers, policy gradients, advantages and GAE, PPO's clipped objective, and the reward models behind RLHF.
 
 ## Tensors & Layers
 
@@ -294,6 +295,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Linear vs Cosine Schedules](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/linear-vs-cosine-schedules) | Medium | Don't destroy the image too early |
 | 19 | [Fréchet Distance Between Feature Sets](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/fr-chet-distance-between-feature-sets) | Hard | How FID scores generators |
 | 20 | [Why Stable Diffusion Works in Latent Space](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/generative/why-stable-diffusion-works-in-latent-space) | Easy | Compress first, then diffuse |
+
+## Reinforcement Learning: Bandits to RLHF
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [ε-Greedy Action Choice](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/greedy-action-choice) | Easy | Explore a little, exploit the rest |
+| 2 | [Update Action Values Incrementally](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/update-action-values-incrementally) | Easy | A running mean without storing rewards |
+| 3 | [Upper Confidence Bound (UCB1)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/upper-confidence-bound-ucb1) | Medium | Optimism in the face of uncertainty |
+| 4 | [Measure Regret](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/measure-regret) | Easy | What exploration costs |
+| 5 | [Discounted Return](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/discounted-return) | Easy | Rewards now are worth more |
+| 6 | [Returns-to-Go for Every Step](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/returns-to-go-for-every-step) | Easy | Work backwards |
+| 7 | [Evaluate a Policy](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/evaluate-a-policy) | Medium | The Bellman expectation equation |
+| 8 | [Value Iteration](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/value-iteration) | Medium | Find the best values and policy |
+| 9 | [Policy Iteration](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/policy-iteration) | Medium | Evaluate, improve, repeat |
+| 10 | [From Values to Action Values](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/from-values-to-action-values) | Easy | One-step lookahead |
+| 11 | [Monte Carlo Value Estimates](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/monte-carlo-value-estimates) | Medium | Average the returns you saw |
+| 12 | [TD(0) Learning](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/td-0-learning) | Medium | Learn from every step, not every episode |
+| 13 | [Q-Learning](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/q-learning) | Medium | Learn the best action values off-policy |
+| 14 | [SARSA vs Q-Learning](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/sarsa-vs-q-learning) | Medium | On-policy vs off-policy targets |
+| 15 | [An Experience Replay Buffer](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/an-experience-replay-buffer) | Easy | Why DQN remembers |
+| 16 | [The Policy-Gradient Step](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/the-policy-gradient-step) | Medium | ∇ log π for a softmax policy |
+| 17 | [Advantages With a Baseline](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/advantages-with-a-baseline) | Easy | Lower variance, same direction |
+| 18 | [Generalised Advantage Estimation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/generalised-advantage-estimation) | Hard | Blend one-step and long-run advantages |
+| 19 | [PPO's Clipped Objective](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/ppos-clipped-objective) | Medium | Don't move the policy too far at once |
+| 20 | [Train a Reward Model for RLHF](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/train-a-reward-model-for-rlhf) | Medium | Learn from human preferences |
 
 ## Build
 

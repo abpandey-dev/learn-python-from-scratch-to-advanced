@@ -70,6 +70,7 @@ NOTES = {
  "rag": ("RAG is an open-book exam: first find the right pages, then answer from them.", "Chunking, hybrid search, re-ranking, and measuring retrieval separately from the answer."),
  "agents-production": ("An agent is an employee in a loop. Give it a budget, limited permissions and someone checking its work.", "When not to use agents, evals, latency percentiles, safety and monitoring."),
  "generative": ("A diffusion model is a sculptor working backwards: start from a block of pure noise and chip a little away at every step until a picture appears.", "Autoencoder vs VAE, the reparameterisation trick and KL term, GAN losses, mode collapse and instability, the diffusion forward and reverse process, guidance, latent diffusion and FID."),
+ "reinforcement": ("Reinforcement learning is training a dog with treats: nobody shows it the right move, it tries things, and the treat tells it — sometimes much later — what worked.", "Exploration vs exploitation, UCB and regret, returns and discounting, the Bellman equations, value vs policy iteration, Monte Carlo vs TD, Q-learning vs SARSA, DQN replay and target networks, policy gradients, advantages and GAE, PPO clipping, RLHF, DPO and reward hacking."),
 },
 "handbook": {
  "arrays": ("Hash maps trade a little memory for a huge speed-up: remember what you've seen, rather than searching again.", "Spotting hash-map and prefix-sum patterns, and in-place tricks."),

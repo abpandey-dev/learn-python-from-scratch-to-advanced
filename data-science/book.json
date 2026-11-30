@@ -2,7 +2,7 @@
   "title": "Python for Data Science",
   "url": "https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/",
   "unit": "practice questions with answers",
-  "summary": "NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, causal inference (propensity scores, DiD, IV, uplift), and product-sense metric cases · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.",
+  "summary": "NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, causal inference (propensity scores, DiD, IV, uplift), product-sense metric cases, Bayesian statistics and sampling, and dashboards and event tracking · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.",
   "trace_brute": true,
   "plain": true,
   "prelude": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\n"

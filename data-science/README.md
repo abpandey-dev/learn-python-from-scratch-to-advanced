@@ -1,6 +1,6 @@
 # Python for Data Science
 
-15 topics · theory with 93 theory questions · 115 lessons from basics to advanced · 300 practice questions with answers · NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, causal inference (propensity scores, DiD, IV, uplift), and product-sense metric cases · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.
+17 topics · theory with 105 theory questions · 125 lessons from basics to advanced · 340 practice questions with answers · NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, causal inference (propensity scores, DiD, IV, uplift), product-sense metric cases, Bayesian statistics and sampling, and dashboards and event tracking · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/
 
@@ -23,6 +23,8 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Polars & DuckDB](#polars-duckdb) — The modern, fast way to wrangle data on one machine: Polars expressions, lazy queries, window functions, joins, pivots, rolling windows, strings, nulls, lists and dedupe — and DuckDB SQL straight on your data: HAVING, running totals and LAG, QUALIFY, FILTER, ASOF joins, lists and gap-filled dates. Every answer is also shown in plain Python.
 - [Causal Inference & Uplift](#causal-inference-uplift) — Move from 'these go together' to 'this caused that': Simpson's paradox, potential outcomes, selection bias, CUPED, adjustment for confounders, propensity scores, IPW, matching, balance and overlap, difference-in-differences, instrumental variables, regression discontinuity, and uplift models that decide whom to target.
 - [Product Sense & Metric Cases](#product-sense-metric-cases) — The analytics case interview: 'revenue fell 8%, why?' Decompose a change into drivers, find the segment behind a drop, separate mix shift from rate change, tell global from local and real from broken logging, decide launches with guardrails, spot novelty and cannibalisation, reason about elasticity, payback and market size, define metrics carefully, prioritise with RICE, and avoid ratio and average traps.
+- [Bayesian Statistics & Sampling](#bayesian-statistics-sampling) — Thinking in distributions: priors and posteriors, Beta-Binomial updates, MLE vs MAP vs posterior mean, credible intervals, Bayesian A/B tests, Normal and Gamma-Poisson updates, posterior predictions and empirical-Bayes shrinkage — then how data is collected: systematic, stratified, Neyman and cluster sampling, reservoir sampling, survey weights, post-stratification, sample size, survivorship bias and effective sample size.
+- [Dashboards & Event Tracking](#dashboards-event-tracking) — Build the numbers behind dashboards and the data that feeds them: KPI cards with deltas, RAG status, weekly resampling, stacked shares, drill-downs, filters, per-capita maps, indexed comparisons, sparklines, chart choice and waterfalls; then product event tracking — tracking-plan validation, naming conventions, de-duplication, identity stitching, UTM channels, attribution models, activation thresholds, viral loops and tracking-health alerts.
 
 ## NumPy Basics
 
@@ -398,6 +400,56 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Marketplace Balance](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/marketplace-balance) | Easy | Supply, demand and fill rate |
 | 19 | [Heavy Users Skew the Average](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/heavy-users-skew-the-average) | Easy | Mean, median or trimmed mean? |
 | 20 | [Adjust a Drop for Seasonality](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/product-sense/adjust-a-drop-for-seasonality) | Medium | Compare with the same week last year |
+
+## Bayesian Statistics & Sampling
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Update a Beta Prior](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/update-a-beta-prior) | Easy | Conjugate updating |
+| 2 | [How Strong Is the Prior?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/how-strong-is-the-prior) | Easy | Pseudo-counts |
+| 3 | [MLE vs MAP vs Posterior Mean](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/mle-vs-map-vs-posterior-mean) | Easy | Three point estimates |
+| 4 | [A 95% Credible Interval](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/a-95-credible-interval) | Medium | Quantiles of the posterior |
+| 5 | [Bayesian A/B Test](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/bayesian-a-b-test) | Hard | Probability that B beats A |
+| 6 | [Normal Prior, Normal Data](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/normal-prior-normal-data) | Medium | Precision-weighted averaging |
+| 7 | [Gamma-Poisson for Rates](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/gamma-poisson-for-rates) | Medium | Bayesian counts per day |
+| 8 | [Posterior Predictive](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/posterior-predictive) | Medium | What will happen next? |
+| 9 | [Empirical-Bayes Shrinkage](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/empirical-bayes-shrinkage) | Hard | Don't trust 3/3 clicks |
+| 10 | [Systematic Sampling](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/systematic-sampling) | Easy | Every k-th item |
+| 11 | [Stratified Sample Allocation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/stratified-sample-allocation) | Medium | Proportional to stratum size |
+| 12 | [Neyman Allocation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/neyman-allocation) | Medium | Sample more where it varies more |
+| 13 | [Estimate From a Stratified Sample](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/estimate-from-a-stratified-sample) | Medium | Weighted mean and its standard error |
+| 14 | [Cluster Sampling Total](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/cluster-sampling-total) | Easy | Sample whole groups |
+| 15 | [Reservoir Sampling](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/reservoir-sampling) | Medium | A uniform sample from a stream |
+| 16 | [Survey Weights](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/survey-weights) | Medium | Horvitz–Thompson and Hájek |
+| 17 | [Post-Stratification](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/post-stratification) | Medium | Fix a skewed sample after the fact |
+| 18 | [Sample Size for a Survey](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/sample-size-for-a-survey) | Easy | Margin of error and finite populations |
+| 19 | [Survivorship Bias](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/survivorship-bias) | Easy | The funds you no longer see |
+| 20 | [Effective Sample Size of Weights](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/bayes-sampling/effective-sample-size-of-weights) | Medium | Weighting costs precision |
+
+## Dashboards & Event Tracking
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [KPI Cards With Deltas](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/kpi-cards-with-deltas) | Easy | Value, change and whether it's good |
+| 2 | [Red, Amber, Green](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/red-amber-green) | Easy | Traffic-light status |
+| 3 | [Resample Daily Data to Weeks](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/resample-daily-data-to-weeks) | Easy | Weeks starting Monday |
+| 4 | [Data for a 100% Stacked Bar](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/data-for-a-100-stacked-bar) | Easy | Shares within each bar |
+| 5 | [Drill Down a Hierarchy](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/drill-down-a-hierarchy) | Medium | Region → city → store |
+| 6 | [Apply Dashboard Filters](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/apply-dashboard-filters) | Medium | Equals, one-of and date ranges |
+| 7 | [Normalise a Map Per Capita](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/normalise-a-map-per-capita) | Easy | Big states aren't automatically 'worse' |
+| 8 | [Index Series to 100](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/index-series-to-100) | Easy | Compare growth, not size |
+| 9 | [Sparkline Highlights](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/sparkline-highlights) | Easy | Min, max, last and trend |
+| 10 | [Choose the Right Chart](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/choose-the-right-chart) | Easy | Match the question to the visual |
+| 11 | [Waterfall Chart Steps](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/waterfall-chart-steps) | Medium | How we got from A to B |
+| 12 | [Validate Events Against a Tracking Plan](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/validate-events-against-a-tracking-plan) | Medium | Catch bad data at the source |
+| 13 | [Event Naming Conventions](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/event-naming-conventions) | Easy | object_action in snake_case |
+| 14 | [De-duplicate Retried Events](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/de-duplicate-retried-events) | Easy | Same event_id, count once |
+| 15 | [Stitch Anonymous and Logged-In Users](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/stitch-anonymous-and-logged-in-users) | Medium | Identity resolution |
+| 16 | [UTM Parameters and Channel Grouping](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/utm-parameters-and-channel-grouping) | Medium | Where did the visit come from? |
+| 17 | [Attribution Models](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/attribution-models) | Medium | Who gets credit for a sale? |
+| 18 | [Find the Activation 'Aha' Threshold](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/find-the-activation-aha-threshold) | Medium | X actions in week one → retained |
+| 19 | [A Viral Growth Loop](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/a-viral-growth-loop) | Easy | The k-factor |
+| 20 | [Tracking-Health Alerts](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/dashboards-tracking/tracking-health-alerts) | Medium | Spot broken instrumentation |
 
 ## Build
 

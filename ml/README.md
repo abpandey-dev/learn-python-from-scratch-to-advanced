@@ -1,6 +1,6 @@
 # Machine Learning from Scratch
 
-14 topics · theory with 87 theory questions · 124 lessons from basics to advanced · 280 practice questions with answers · Data preparation, linear and logistic regression, model evaluation, k-NN, Naive Bayes and SVM, decision trees, ensembles, clustering, tuning and pipelines, neural networks, recommender systems, explainability and fairness, MLOps, and applied ML (feature engineering, anomaly detection, text and computer vision) · every algorithm is built from scratch in plain Python and NumPy, then done again with scikit-learn, both shown running step by step.
+15 topics · theory with 93 theory questions · 129 lessons from basics to advanced · 300 practice questions with answers · Data preparation, linear and logistic regression, model evaluation, k-NN, Naive Bayes and SVM, decision trees, ensembles, clustering, tuning and pipelines, neural networks, recommender systems, explainability and fairness, MLOps, applied ML (feature engineering, anomaly detection, text and computer vision), and mixtures, topic models and LIME · every algorithm is built from scratch in plain Python and NumPy, then done again with scikit-learn, both shown running step by step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/
 
@@ -22,6 +22,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Explainability, Fairness & Imbalanced Data](#explainability-fairness-imbalanced-data) — Open the black box and check it is fair: linear contributions and Shapley values, permutation importance, partial dependence, counterfactuals, fairness metrics across groups, calibration, thresholds and class weights for imbalanced data, and privacy basics.
 - [MLOps: Deploying & Monitoring Models](#mlops-deploying-monitoring-models) — Take a model from notebook to production: experiment tracking and a model registry, data validation gates, saving and serving models, request validation, batch scoring, canary and shadow releases, latency budgets, point-in-time features, drift detection (PSI, KS), monitoring and retraining triggers.
 - [Applied ML: Features, Anomalies, Text & Vision](#applied-ml-features-anomalies-text-vision) — The practical skills between textbook ML and real projects: one-hot and target encoding, date features, filtering redundant features, spotting leakage, four ways to find anomalies and how to score them, judging a t-SNE/UMAP picture, bag-of-words, Naive Bayes text classification, n-grams, entity tagging and scoring, and the core of object detection — IoU, non-max suppression, matching detections — plus what transfer learning actually trains.
+- [Mixtures, Topic Models & Local Explanations](#mixtures-topic-models-local-explanations) — Soft clustering and text structure: Gaussian mixtures with the EM algorithm, log-likelihood and BIC, soft vs hard assignment, k-means++ seeding; topic models with NMF and LSA, dominant topics, coherence and diversity; LIME local explanations; and fine-tuning a pretrained text encoder — pooling, a classification head, frozen layers and layer-wise learning rates.
 
 ## ML Basics & Data Preparation
 
@@ -372,6 +373,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Non-Maximum Suppression](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/applied-ml/non-maximum-suppression) | Medium | One box per object |
 | 19 | [Match Detections to Ground Truth](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/applied-ml/match-detections-to-ground-truth) | Medium | TP, FP, FN for detection |
 | 20 | [Transfer Learning: What Gets Trained?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/applied-ml/transfer-learning-what-gets-trained) | Easy | Freeze the backbone, train the head |
+
+## Mixtures, Topic Models & Local Explanations
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [GMM E-Step: Responsibilities](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/gmm-e-step-responsibilities) | Medium | Soft cluster membership |
+| 2 | [GMM M-Step: Refit the Components](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/gmm-m-step-refit-the-components) | Medium | Weighted means and variances |
+| 3 | [Mixture Log-Likelihood](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/mixture-log-likelihood) | Easy | How well the mixture explains the data |
+| 4 | [Run EM for a 1-D Mixture](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/run-em-for-a-1-d-mixture) | Hard | Alternate E and M |
+| 5 | [Choose k With BIC](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/choose-k-with-bic) | Easy | Reward fit, punish parameters |
+| 6 | [Soft vs Hard Assignment](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/soft-vs-hard-assignment) | Easy | When is a point unsure? |
+| 7 | [k-Means++ Seeding](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/k-means-seeding) | Medium | Spread out the starting centres |
+| 8 | [One NMF Update](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/one-nmf-update) | Medium | Multiplicative updates keep everything non-negative |
+| 9 | [Topics From NMF](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/topics-from-nmf) | Hard | Read the topic-word matrix |
+| 10 | [Latent Semantic Analysis](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/latent-semantic-analysis) | Medium | Topics from the top singular vector |
+| 11 | [Dominant Topic per Document](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/dominant-topic-per-document) | Easy | Read the document-topic matrix |
+| 12 | [Topic Coherence (UMass)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/topic-coherence-umass) | Medium | Do the top words appear together? |
+| 13 | [Topic Diversity](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/topic-diversity) | Easy | Are the topics actually different? |
+| 14 | [LIME: Weight the Perturbations](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/lime-weight-the-perturbations) | Easy | Closer samples matter more |
+| 15 | [LIME: Fit the Local Surrogate](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/lime-fit-the-local-surrogate) | Medium | Weighted linear regression |
+| 16 | [LIME: Explain in Words](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/lime-explain-in-words) | Easy | Top features and their direction |
+| 17 | [A Classification Head on an Encoder](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/a-classification-head-on-an-encoder) | Easy | Fine-tuning BERT-style models |
+| 18 | [Mean Pooling With an Attention Mask](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/mean-pooling-with-an-attention-mask) | Medium | Ignore the padding |
+| 19 | [Freeze Layers, Count Trainable Parameters](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/freeze-layers-count-trainable-parameters) | Easy | Cheaper fine-tuning |
+| 20 | [Layer-Wise Learning-Rate Decay](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/ml/#/q/mixtures-topics/layer-wise-learning-rate-decay) | Easy | Change the top layers more |
 
 ## Build
 

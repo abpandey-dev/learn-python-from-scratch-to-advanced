@@ -1,6 +1,6 @@
 # Math for Data Science & Machine Learning
 
-10 topics · theory with 55 theory questions · 103 lessons from basics to advanced · 200 practice questions with answers · Arithmetic, algebra, functions, vectors, matrices, eigenvectors and PCA, calculus, gradient descent, probability and distributions · taught from zero for someone learning math for the first time · every question is solved by hand in plain Python and again with NumPy or a formula, both shown running step by step with graphs.
+11 topics · theory with 61 theory questions · 107 lessons from basics to advanced · 220 practice questions with answers · Arithmetic, algebra, functions, vectors, matrices, eigenvectors and PCA, calculus, gradient descent, probability, distributions and constrained optimisation · taught from zero for someone learning math for the first time · every question is solved by hand in plain Python and again with NumPy or a formula, both shown running step by step with graphs.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/
 
@@ -18,6 +18,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Gradients & Optimisation](#gradients-optimisation) — How machines learn: partial derivatives, the gradient, gradient descent and learning rates, fitting a line by descent, backpropagation through a neuron, logistic regression, Hessians and convexity.
 - [Probability](#probability) — Measuring uncertainty: counting outcomes, permutations and combinations, the rules of probability, conditional probability, Bayes' theorem, independence and expected value.
 - [Distributions & Information](#distributions-information) — The shapes randomness takes — Bernoulli, binomial, Poisson, uniform, normal, exponential — the central limit theorem, and the information theory behind ML losses: entropy, cross-entropy, KL divergence, softmax, log-loss, Gini and maximum likelihood.
+- [Constrained Optimisation & Geometry for ML](#constrained-optimisation-geometry-for-ml) — The geometry behind linear classifiers and the maths of optimising with rules attached: hyperplanes, distances and margins, half-spaces and convex hulls, Lagrange multipliers, KKT and active constraints, projections onto boxes and the simplex, linear programming, penalty and barrier methods, duality, and eigenvectors as constrained optima.
 
 ## Numbers & Arithmetic
 
@@ -268,6 +269,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Information Gain of a Split](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/distributions/information-gain-of-a-split) | Hard | How decision trees choose questions |
 | 19 | [Maximum Likelihood for a Coin](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/distributions/maximum-likelihood-for-a-coin) | Medium | Best p for the data |
 | 20 | [Log-Likelihood Under a Normal Model](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/distributions/log-likelihood-under-a-normal-model) | Medium | Σ log f(xᵢ) |
+
+## Constrained Optimisation & Geometry for ML
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Which Side of the Hyperplane?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/which-side-of-the-hyperplane) | Easy | The sign of w·x + b |
+| 2 | [Distance to a Hyperplane](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/distance-to-a-hyperplane) | Easy | Normalise by ‖w‖ |
+| 3 | [Margin of a Linear Classifier](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/margin-of-a-linear-classifier) | Medium | How close is the nearest point? |
+| 4 | [Inside a Polygon of Half-Spaces](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/inside-a-polygon-of-half-spaces) | Easy | All constraints at once |
+| 5 | [Lagrange Multipliers: Best Spend Under a Budget](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/lagrange-multipliers-best-spend-under-a-budget) | Medium | ∇f = λ∇g |
+| 6 | [Closest Point on a Plane](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/closest-point-on-a-plane) | Medium | Projection via Lagrange |
+| 7 | [Check the Lagrange Condition](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/check-the-lagrange-condition) | Medium | Are the gradients parallel? |
+| 8 | [KKT With a Box Constraint](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/kkt-with-a-box-constraint) | Medium | Active or inactive? |
+| 9 | [Projected Gradient Descent](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/projected-gradient-descent) | Medium | Step, then pull back into the box |
+| 10 | [Project Onto the Probability Simplex](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/project-onto-the-probability-simplex) | Hard | Make a vector a valid distribution |
+| 11 | [Linear Programming in 2-D](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/linear-programming-in-2-d) | Medium | The optimum is at a corner |
+| 12 | [The Penalty Method](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/the-penalty-method) | Medium | Turn a constraint into a cost |
+| 13 | [Is the Point in the Convex Hull?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/is-the-point-in-the-convex-hull) | Hard | Convex combinations |
+| 14 | [Find the Support Vectors](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/find-the-support-vectors) | Easy | Points on the margin |
+| 15 | [Soft-Margin Slack](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/soft-margin-slack) | Medium | How much each point breaks the rules |
+| 16 | [Lagrangian Duality in One Dimension](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/lagrangian-duality-in-one-dimension) | Hard | The dual gives a lower bound |
+| 17 | [Ridge as a Norm Constraint](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/ridge-as-a-norm-constraint) | Medium | Penalty and budget are two views |
+| 18 | [Maximise a Linear Function on a Circle](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/maximise-a-linear-function-on-a-circle) | Easy | Cauchy–Schwarz |
+| 19 | [Eigenvectors as Constrained Optima](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/eigenvectors-as-constrained-optima) | Medium | The Rayleigh quotient |
+| 20 | [The Log-Barrier Path](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/math/#/q/constrained-optimisation/the-log-barrier-path) | Medium | Interior-point methods in miniature |
 
 ## Build
 

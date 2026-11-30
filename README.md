@@ -6,7 +6,7 @@ A complete, interactive path for learning Python: a beginner course from the fir
 
 **Companion course:** [Data Engineering from Scratch to Advanced](https://github.com/abpandey-dev/data-engineering-from-scratch-to-advanced) covers big data (Spark, Airflow, Kafka, lakehouses, dbt, cloud) and has a [SQL IDE](https://abpandey-dev.github.io/data-engineering-from-scratch-to-advanced/ide/sql.html) with automatically checked questions.
 
-## [Teacher's Notebooks](notebooks/) — 119 notebooks · 806 lessons · 2,380 questions
+## [Teacher's Notebooks](notebooks/) — 125 notebooks · 835 lessons · 2,500 questions
 
 Every course below as Jupyter notebooks, explained the way a teacher would. Open any of them in Google Colab with nothing to install. Each has lessons with worked numbers, practice cells that check your answer, hints and two answers hidden until you want them, advice on explaining each answer aloud, and interview questions to practise. **[Start here](notebooks/00_START_HERE.ipynb)**, or see the [full list](notebooks/README.md).
 
@@ -44,7 +44,7 @@ The step most portfolios skip. Take the churn model, wrap it in a tested FastAPI
 - Every practice question has **Solve it yourself**: it opens a starter function and a **Check** button that runs the question's tests. Every answer and lesson example has **Open in editor**.
 - **Share** copies a link that contains your code.
 
-## [Python from Scratch](python-course/) — 13 topics · 260 practice questions
+## [Python from Scratch](python-course/) — 14 topics · 280 practice questions
 
 A full course for someone writing their first line of Python. Each topic has a **Theory** tab (definitions, rules, tables, common mistakes and theory questions with answers), **Lessons** from the basics to advanced use, and **20 practice questions**, each answered twice — a brute-force "long way" and an optimal "Pythonic way". Every lesson example and every answer can be watched **running line by line**: variables, objects, the call stack and printed output update at each step, like Python Tutor.
 
@@ -65,8 +65,9 @@ A full course for someone writing their first line of Python. Each topic has a *
 | 11 | Object-Oriented Programming | classes, properties, inheritance, polymorphism, dunder methods, dataclasses |
 | 12 | Errors, Exceptions & Files | try / except / else / finally, custom exceptions, files, context managers |
 | 13 | Modules, Packages, APIs & JSON | imports, packages, pip and virtual environments, JSON, URLs, status codes, pagination, retries, rate limits, caching |
+| 14 | Web Scraping & Automation | links, classes, tables, meta tags and JSON-LD from HTML; absolute and canonical URLs; cleaning text and prices; robots.txt; breadth-first crawling, pagination, polite schedules, sitemaps, change detection; CSV, bulk renaming, organising files, log summaries |
 
-## [Python for Data Science](data-science/) — 15 topics · 300 practice questions
+## [Python for Data Science](data-science/) — 17 topics · 340 practice questions
 
 The next step after the Python course: the libraries data analysts use every day. Each topic has a **Theory** tab, **Lessons** from basics to advanced, and **20 practice questions**. Every question is answered twice — a **brute-force answer in plain Python** (loops and lists, so you see what the library does for you) and an **optimal answer using the library** — and both can be watched running line by line, with arrays and DataFrames shown as tables and every chart drawn as an image. Chart questions are checked by inspecting the figure (number of bars, titles, labels, colours).
 
@@ -89,10 +90,12 @@ The next step after the Python course: the libraries data analysts use every day
 | 13 | Polars & DuckDB | Polars expressions, lazy queries, window functions with `over`, joins and anti joins, pivot, rolling, strings, explode; DuckDB SQL on DataFrames, HAVING, running totals and LAG, QUALIFY, FILTER, ASOF joins, gap-filled dates |
 | 14 | Causal Inference & Uplift | Simpson's paradox, potential outcomes and selection bias, CUPED, experiment CIs, stratification, the do-operator, regression adjustment, propensity scores, IPW, matching, balance, overlap, difference-in-differences, parallel trends, IV and 2SLS, regression discontinuity, uplift and Qini curves |
 | 15 | Product Sense & Metric Cases | revenue driver decomposition, segment contribution, mix shift vs rate, global vs local drops, broken tracking, launch decisions with guardrails, novelty, cannibalisation, elasticity, CAC payback, market sizing, metric definitions, RICE, Goodhart, ratio metrics, leading indicators, marketplaces, seasonality |
+| 16 | Bayesian Statistics & Sampling | Beta-Binomial updates, MLE vs MAP, credible intervals, Bayesian A/B tests, Normal and Gamma-Poisson updates, posterior predictive, empirical-Bayes shrinkage, systematic/stratified/Neyman/cluster/reservoir sampling, survey weights, post-stratification, sample size, survivorship bias, effective sample size |
+| 17 | Dashboards & Event Tracking | KPI cards, RAG status, weekly resampling, stacked shares, drill-down, filters, per-capita maps, indexing to 100, sparklines, chart choice, waterfalls, tracking-plan validation, naming conventions, de-duplication, identity stitching, UTM channels, attribution, activation thresholds, viral loops, tracking-health alerts |
 
 The IDE loads NumPy, pandas, Matplotlib and Seaborn automatically when your code imports them, shows the charts you draw, and checks data-science answers too.
 
-## [Math for Data Science & Machine Learning](math/) — 10 topics · 200 practice questions
+## [Math for Data Science & Machine Learning](math/) — 11 topics · 220 practice questions
 
 The math that data science and ML are built on, taught from zero for someone who has never studied math (or forgot it all). Topics go in order, each using only what came before. Every idea is explained in plain words with a picture first, then the formula, then where it is used in ML. Each topic has a **Theory** tab, **Lessons** from basics to advanced with graphs, and **20 practice questions**. Each question is solved twice: **by hand** in plain Python, showing every step as you would on paper, and **with NumPy or a formula**. Both versions can be watched running line by line.
 
@@ -110,8 +113,9 @@ The math that data science and ML are built on, taught from zero for someone who
 | 8 | Gradients & Optimisation | partial derivatives, gradient, gradient descent, backpropagation, convexity | how every model is trained |
 | 9 | Probability | counting, conditional probability, Bayes, independence, expected value | reasoning under uncertainty, Naive Bayes |
 | 10 | Distributions & Information | binomial, Poisson, normal, CLT, entropy, cross-entropy, KL, softmax, log-loss, MLE | loss functions and probabilistic models |
+| 11 | Constrained Optimisation & Geometry for ML | hyperplanes, distances and margins, half-spaces, convex hulls, Lagrange multipliers, KKT, projections onto boxes and the simplex, linear programming, penalty and barrier methods, duality, ridge as a constraint, Rayleigh quotient |
 
-## [Machine Learning from Scratch](ml/) — 14 topics · 280 practice questions
+## [Machine Learning from Scratch](ml/) — 15 topics · 300 practice questions
 
 Learn how machine learning works by building every algorithm yourself, then using scikit-learn. Each topic has a **Theory** tab, **9–12 detailed lessons** that work real examples by hand, step by step, and **20 practice questions**. Each question is answered twice: **from scratch** in plain Python and NumPy, and **with scikit-learn** (or NumPy and SciPy where the library has no direct function). Both can be watched running line by line. Take the Math course first if vectors and derivatives are new.
 
@@ -133,6 +137,7 @@ Learn how machine learning works by building every algorithm yourself, then usin
 | 12 | Explainability, Fairness & Imbalanced Data | linear contributions, Shapley values, permutation importance, partial dependence, counterfactuals, fairness metrics, calibration, class weights, thresholds, privacy |
 | 13 | MLOps: Deploying & Monitoring Models | experiment tracking, model registry, data gates, serialisation, request validation, canary and shadow releases, latency, point-in-time joins, PSI and KS drift, retraining |
 | 14 | Applied ML: Features, Anomalies, Text & Vision | one-hot and target encoding, date features, feature filtering, leakage, z-score/IQR/MAD/k-NN anomalies and how to score them, t-SNE trustworthiness, bag of words, Naive Bayes text classification, bigrams, BIO tagging and entity F1, IoU, non-max suppression, detection matching, transfer learning |
+| 15 | Mixtures, Topic Models & Local Explanations | GMM E- and M-steps, EM, BIC, soft assignment, k-means++, NMF and LSA topics, coherence, diversity, LIME weights and surrogates, classification heads, masked pooling, freezing, layer-wise learning rates |
 
 ## [Deep Learning & LLMs](deep-learning/) — 15 topics · 300 practice questions
 
@@ -214,7 +219,7 @@ The tools every engineering job assumes on day one, and that take-home assignmen
 | 7 | Docker & Containers | image references, layer caching, multi-stage builds, .dockerignore, Dockerfile linting, compose order and variables, restart policies, volumes, Kubernetes QoS and probes |
 | 8 | CI/CD With GitHub Actions | matrices, job graphs, path filters, caching, concurrency, step conditions, check status, workflow validation, sharding, changelogs, environments, DORA, least privilege |
 
-## [Interview Prep](interview/) — 7 topics · 140 practice questions
+## [Interview Prep](interview/) — 8 topics · 160 practice questions
 
 The interview topics the other courses leave out. Each topic has a **Theory** tab, detailed **lessons** with worked examples, and **20 practice questions**, each answered step by step and again the efficient way.
 
@@ -229,6 +234,7 @@ The interview topics the other courses leave out. Each topic has a **Theory** ta
 | 5 | ML System Design | a design framework, sizing, leakage, calibration, recommender, fraud and LLM assistant walkthroughs, rollout |
 | 6 | Concurrency & Async Python | threads vs processes vs asyncio, the GIL, semaphores, Amdahl's law, race conditions, deadlocks and lock ordering, compare-and-swap, read–write locks, barriers, backpressure, scheduling, an event loop from generators, blocking calls, TaskGroup, request coalescing |
 | 7 | OS & Networking Fundamentals | FCFS vs SJF, page replacement and Belady's anomaly, address translation, TLB, banker's algorithm, memory allocation, disk scheduling, process states, fork(); subnets, longest-prefix routing, TCP handshake, bandwidth-delay product, congestion control, HTTPS/QUIC round trips, DNS caching, HTTP parsing, checksums, fragmentation |
+| 8 | SQL Beyond SELECT: Schema, Views, Triggers & Procedures | constraints and cascades, views and materialised views, soft deletes, audit and stock triggers, UDFs and custom aggregates, stored-procedure transactions, savepoints, generated columns, the leftmost-prefix rule, normalisation and functional dependencies, JSON columns, isolation levels, partitioning, id reuse |
 
 ## [Behavioural Interviews](behavioural/) — a guide, 66 questions and a practice drill
 

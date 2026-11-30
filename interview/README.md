@@ -1,6 +1,6 @@
 # Interview Prep
 
-7 topics · theory with 81 theory questions · 45 lessons from basics to advanced · 140 interview questions · SQL, advanced Python, classic algorithms, statistics, ML system design, concurrency (threads, processes, asyncio) and OS & networking, with a step-by-step and an efficient answer for each.
+8 topics · theory with 88 theory questions · 51 lessons from basics to advanced · 160 interview questions · SQL, advanced Python, classic algorithms, statistics, ML system design, concurrency (threads, processes, asyncio), OS & networking, and SQL beyond SELECT, with a step-by-step and an efficient answer for each.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/
 
@@ -15,6 +15,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [ML System Design](#ml-system-design) — How to answer 'design a recommender, fraud or RAG system': a repeatable framework, back-of-envelope sizing, data and label problems, online vs offline metrics, serving trade-offs and monitoring.
 - [Concurrency & Async Python](#concurrency-async-python) — Threads, processes and asyncio, and the bugs that come with them: concurrent vs sequential time, semaphores, Amdahl's law, race conditions, deadlocks and lock ordering, compare-and-swap, read–write locks, barriers, producer–consumer backpressure, scheduling, an event loop built from generators, blocking calls, TaskGroup cancellation, request coalescing and result ordering.
 - [OS & Networking Fundamentals](#os-networking-fundamentals) — The CS-fundamentals round: CPU scheduling, page replacement and Belady's anomaly, address translation and the TLB, the banker's algorithm, memory allocation, disk scheduling, process states and fork(); subnets and longest-prefix routing, the TCP handshake, windows and congestion control, round trips for HTTPS and QUIC, DNS caching, HTTP parsing, checksums and IP fragmentation.
+- [SQL Beyond SELECT: Schema, Views, Triggers & Procedures](#sql-beyond-select-schema-views-triggers-procedures) — The database-engineering side of SQL interviews: constraints and foreign keys with cascades, views and materialised views, soft deletes, triggers for audit logs and invariants, user-defined functions and aggregates, stored-procedure style transactions and savepoints, generated columns, composite indexes, normalisation and functional dependencies, JSON columns, isolation levels, partitioning and auto-increment behaviour.
 
 ## SQL for Interviews
 
@@ -190,6 +191,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Parse an HTTP Request](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/parse-an-http-request) | Medium | Request line, headers, body |
 | 19 | [The Internet Checksum](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/the-internet-checksum) | Medium | Ones' complement sum |
 | 20 | [IP Fragmentation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/os-networking/ip-fragmentation) | Medium | Fitting a packet through a small MTU |
+
+## SQL Beyond SELECT: Schema, Views, Triggers & Procedures
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Constraints Catch Bad Rows](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/constraints-catch-bad-rows) | Easy | Let the database say no |
+| 2 | [ON DELETE CASCADE](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/on-delete-cascade) | Easy | No orphaned rows |
+| 3 | [A View for a Report](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/a-view-for-a-report) | Easy | Name a query once, reuse it |
+| 4 | [View vs Materialised View](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/view-vs-materialised-view) | Medium | Live or stored? |
+| 5 | [An Audit-Log Trigger](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/an-audit-log-trigger) | Medium | Record every price change |
+| 6 | [Keep Stock in Sync With a Trigger](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/keep-stock-in-sync-with-a-trigger) | Medium | Derived data that can't drift |
+| 7 | [Block Invalid Updates](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/block-invalid-updates) | Medium | A BEFORE trigger that raises |
+| 8 | [Soft Delete With a View](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/soft-delete-with-a-view) | Easy | Hide rows instead of losing them |
+| 9 | [A Python Function Inside SQL](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/a-python-function-inside-sql) | Medium | User-defined functions |
+| 10 | [A Custom Aggregate: Median](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/a-custom-aggregate-median) | Medium | SQLite has no MEDIAN |
+| 11 | [A Stored-Procedure Style Transfer](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/a-stored-procedure-style-transfer) | Medium | All or nothing |
+| 12 | [Savepoints: Partial Rollback](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/savepoints-partial-rollback) | Medium | Undo part of a transaction |
+| 13 | [Generated Columns](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/generated-columns) | Easy | Computed once, never wrong |
+| 14 | [The Leftmost-Prefix Rule](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/the-leftmost-prefix-rule) | Medium | When a composite index helps |
+| 15 | [Normalise a Flat Table](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/normalise-a-flat-table) | Medium | Remove repetition |
+| 16 | [Does A Determine B?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/does-a-determine-b) | Easy | Functional dependencies |
+| 17 | [Query a JSON Column](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/query-a-json-column) | Medium | Semi-structured data in SQL |
+| 18 | [Isolation Levels and Anomalies](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/isolation-levels-and-anomalies) | Easy | What can go wrong at each level? |
+| 19 | [Partition a Table by Month](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/partition-a-table-by-month) | Medium | Smaller tables, one view |
+| 20 | [Are IDs Ever Reused?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/interview/#/q/sql-objects/are-ids-ever-reused) | Medium | INTEGER PRIMARY KEY vs AUTOINCREMENT |
 
 ## Build
 

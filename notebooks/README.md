@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**119 notebooks · 806 lessons · 2380 practice questions.**
+**125 notebooks · 835 lessons · 2500 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -16,7 +16,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Python from Scratch
 
-13 notebooks · 81 lessons · 260 questions
+14 notebooks · 85 lessons · 280 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -33,10 +33,11 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 11 | [Object-Oriented Programming](01-python/11_oop.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/01-python/11_oop.ipynb) |
 | 12 | [Errors, Exceptions & Files](01-python/12_exceptions.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/01-python/12_exceptions.ipynb) |
 | 13 | [Modules, Packages, APIs & JSON](01-python/13_modules-apis.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/01-python/13_modules-apis.ipynb) |
+| 14 | [Web Scraping & Automation](01-python/14_web-scraping.ipynb) | 4 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/01-python/14_web-scraping.ipynb) |
 
 ## Python for Data Science
 
-15 notebooks · 115 lessons · 300 questions
+17 notebooks · 125 lessons · 340 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -55,10 +56,12 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 13 | [Polars & DuckDB](02-data-science/13_polars-duckdb.ipynb) | 4 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/13_polars-duckdb.ipynb) |
 | 14 | [Causal Inference & Uplift](02-data-science/14_causal-inference.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/14_causal-inference.ipynb) |
 | 15 | [Product Sense & Metric Cases](02-data-science/15_product-sense.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/15_product-sense.ipynb) |
+| 16 | [Bayesian Statistics & Sampling](02-data-science/16_bayes-sampling.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/16_bayes-sampling.ipynb) |
+| 17 | [Dashboards & Event Tracking](02-data-science/17_dashboards-tracking.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/17_dashboards-tracking.ipynb) |
 
 ## Math for Data Science & ML
 
-10 notebooks · 103 lessons · 200 questions
+11 notebooks · 107 lessons · 220 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -72,10 +75,11 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 8 | [Gradients & Optimisation](03-math/08_optimization.ipynb) | 10 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/03-math/08_optimization.ipynb) |
 | 9 | [Probability](03-math/09_probability.ipynb) | 10 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/03-math/09_probability.ipynb) |
 | 10 | [Distributions & Information](03-math/10_distributions.ipynb) | 11 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/03-math/10_distributions.ipynb) |
+| 11 | [Constrained Optimisation & Geometry for ML](03-math/11_constrained-optimisation.ipynb) | 4 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/03-math/11_constrained-optimisation.ipynb) |
 
 ## Machine Learning from Scratch
 
-14 notebooks · 124 lessons · 280 questions
+15 notebooks · 129 lessons · 300 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -93,6 +97,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 12 | [Explainability, Fairness & Imbalanced Data](04-machine-learning/12_explainability-fairness.ipynb) | 7 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/04-machine-learning/12_explainability-fairness.ipynb) |
 | 13 | [MLOps: Deploying & Monitoring Models](04-machine-learning/13_mlops.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/04-machine-learning/13_mlops.ipynb) |
 | 14 | [Applied ML: Features, Anomalies, Text & Vision](04-machine-learning/14_applied-ml.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/04-machine-learning/14_applied-ml.ipynb) |
+| 15 | [Mixtures, Topic Models & Local Explanations](04-machine-learning/15_mixtures-topics.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/04-machine-learning/15_mixtures-topics.ipynb) |
 
 ## Deep Learning & LLMs
 
@@ -141,7 +146,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Interview Prep
 
-7 notebooks · 45 lessons · 140 questions
+8 notebooks · 51 lessons · 160 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -152,6 +157,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 5 | [ML System Design](07-interview-prep/05_ml-system-design.ipynb) | 8 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/05_ml-system-design.ipynb) |
 | 6 | [Concurrency & Async Python](07-interview-prep/06_concurrency.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/06_concurrency.ipynb) |
 | 7 | [OS & Networking Fundamentals](07-interview-prep/07_os-networking.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/07_os-networking.ipynb) |
+| 8 | [SQL Beyond SELECT: Schema, Views, Triggers & Procedures](07-interview-prep/08_sql-objects.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/07-interview-prep/08_sql-objects.ipynb) |
 
 ## AI Engineering
 

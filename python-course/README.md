@@ -1,6 +1,6 @@
 # Python from Scratch
 
-13 topics · theory with 95 theory questions · 81 lessons from basics to advanced · 260 practice questions with answers · for complete beginners · every question has a brute-force and an optimal solution, and both are shown running line by line like Python Tutor.
+14 topics · theory with 100 theory questions · 85 lessons from basics to advanced · 280 practice questions with answers · for complete beginners: basics to OOP, files, APIs and web scraping · every question has a brute-force and an optimal solution, and both are shown running line by line like Python Tutor.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/
 
@@ -21,6 +21,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Object-Oriented Programming](#object-oriented-programming) — Model things as objects: classes, attributes, methods, encapsulation, inheritance, polymorphism and special methods.
 - [Errors, Exceptions & Files](#errors-exceptions-files) — Handle things that go wrong with try / except / else / finally, raise your own errors, and read and write files safely.
 - [Modules, Packages, APIs & JSON](#modules-packages-apis-json) — Split code into modules and packages, install libraries in a virtual environment, read and write JSON, and call web APIs the safe way: status codes, pagination, retries, rate limits and caching.
+- [Web Scraping & Automation](#web-scraping-automation) — Collect data from web pages and automate the boring parts: extract links, text, tables, meta tags and JSON-LD from HTML; make URLs absolute and canonical; clean text and prices; respect robots.txt; crawl politely with depth limits and pagination; read sitemaps; detect changes; then write CSVs, rename and organise files, and summarise logs.
 
 ## Python Basics
 
@@ -346,6 +347,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Resolve a Relative Import](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/modules-apis/resolve-a-relative-import) | Medium | Packages |
 | 19 | [Read a requirements.txt](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/modules-apis/read-a-requirements-txt) | Easy | Pinned dependencies |
 | 20 | [Compare Version Numbers](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/modules-apis/compare-version-numbers) | Easy | Versions are not strings |
+
+## Web Scraping & Automation
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Extract Every Link](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/extract-every-link) | Easy | The href of each <a> tag |
+| 2 | [Make Links Absolute](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/make-links-absolute) | Easy | Resolve relative URLs |
+| 3 | [Canonicalise URLs](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/canonicalise-urls) | Medium | One page, one URL |
+| 4 | [Text of Elements With a Class](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/text-of-elements-with-a-class) | Medium | Like soup.select('.price') |
+| 5 | [Scrape an HTML Table](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/scrape-an-html-table) | Medium | Rows and cells |
+| 6 | [Read the Meta Tags](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/read-the-meta-tags) | Easy | Title, description and Open Graph |
+| 7 | [Read JSON-LD Structured Data](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/read-json-ld-structured-data) | Medium | The data shops publish for search engines |
+| 8 | [Clean Scraped Text](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/clean-scraped-text) | Easy | Entities, tags and whitespace |
+| 9 | [Parse Prices From Text](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/parse-prices-from-text) | Easy | Symbols, commas and words |
+| 10 | [May I Crawl This? (robots.txt)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/may-i-crawl-this-robots-txt) | Medium | Respect the site's rules |
+| 11 | [Crawl a Site Breadth-First](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/crawl-a-site-breadth-first) | Medium | Depth limits and staying on-site |
+| 12 | [Follow 'Next' Pagination](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/follow-next-pagination) | Easy | Until there is no next page |
+| 13 | [A Polite Crawl Schedule](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/a-polite-crawl-schedule) | Medium | At most one request per domain every d seconds |
+| 14 | [Read a Sitemap](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/read-a-sitemap) | Easy | Find pages changed since a date |
+| 15 | [Detect Page Changes](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/detect-page-changes) | Easy | Hash yesterday and today |
+| 16 | [Read a Form's Fields](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/read-a-forms-fields) | Medium | Hidden tokens included |
+| 17 | [Save Rows as CSV](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/save-rows-as-csv) | Easy | Quoting done right |
+| 18 | [Rename Files in Bulk](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/rename-files-in-bulk) | Medium | Clean names, no collisions |
+| 19 | [Organise Downloads by Type](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/organise-downloads-by-type) | Easy | Group files into folders |
+| 20 | [Summarise a Log File](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/python-course/#/q/web-scraping/summarise-a-log-file) | Medium | The morning report, automated |
 
 ## Build
 

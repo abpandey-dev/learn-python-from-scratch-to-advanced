@@ -6,7 +6,7 @@ A complete, interactive path for learning Python: a beginner course from the fir
 
 **Companion course:** [Data Engineering from Scratch to Advanced](https://github.com/abpandey-dev/data-engineering-from-scratch-to-advanced) covers big data (Spark, Airflow, Kafka, lakehouses, dbt, cloud) and has a [SQL IDE](https://abpandey-dev.github.io/data-engineering-from-scratch-to-advanced/ide/sql.html) with automatically checked questions.
 
-## [Teacher's Notebooks](notebooks/) — 114 notebooks · 778 lessons · 2,280 questions
+## [Teacher's Notebooks](notebooks/) — 115 notebooks · 784 lessons · 2,300 questions
 
 Every course below as Jupyter notebooks, explained the way a teacher would. Open any of them in Google Colab with nothing to install. Each has lessons with worked numbers, practice cells that check your answer, hints and two answers hidden until you want them, advice on explaining each answer aloud, and interview questions to practise. **[Start here](notebooks/00_START_HERE.ipynb)**, or see the [full list](notebooks/README.md).
 
@@ -175,7 +175,7 @@ The skills current AI Engineer roles ask for, built from scratch so nothing is a
 | 9 | Shipping AI Products | streaming (SSE), structured output, retries and fallbacks, coding-agent edits and sandboxing, guardrails, budgets, launch checklist |
 | 10 | Vector Databases & AI Frameworks | metrics and normalisation, IVF, product and int8 quantization, HNSW search, post-filtering, segments, memory sizing, sharded and hybrid search, metadata filters, SQL vector search, embedding and semantic caches, model migration, LangChain-style chains, recursive splitting, prompt templates, retrievers |
 
-## [System Design](system-design/) — 10 topics · 200 practice questions
+## [System Design](system-design/) — 11 topics · 220 practice questions
 
 What backend and senior interviews test, with every building block simulated in plain Python so you can watch it behave: an LRU cache evicting, a consistent-hash ring moving keys, a token bucket refilling, a Raft vote, a Kafka consumer crashing and redelivering. Each topic has a **Theory** tab, **lessons** that walk through full designs, and **20 practice questions**, answered step by step and again the efficient way.
 
@@ -193,6 +193,7 @@ What backend and senior interviews test, with every building block simulated in 
 | 8 | URL Shortener & ID Generation | base62, hashing and collisions, ticket ranges, key-generation service, Snowflake IDs, ULIDs, birthday paradox, Bloom filters |
 | 9 | News Feed, Chat & Notifications | fan-out on write vs read, celebrities, ranking, chat sequencing, unread counts, presence, routing, digests, quiet hours |
 | 10 | Search, Storage, Reliability & the Interview | inverted index, TF-IDF, autocomplete, geohash, chunked uploads, erasure coding, SLOs, burn rates, retry storms, DR, the 45-minute plan |
+| 11 | Low-Level Design: OOP, SOLID & Patterns | SOLID, state, strategy, observer, decorator, command, composite, factory, chain of responsibility; parking lot, elevator, vending machine, undo/redo editor, tic-tac-toe, snakes and ladders, bookings with seat holds, transactions, wildcard event bus, Splitwise, leaderboard, delivery dispatch |
 
 ## [Engineering Toolbox](engineering-toolbox/) — 8 topics · 160 practice questions
 

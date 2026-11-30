@@ -123,6 +123,7 @@ NOTES = {
  "ids": ("A Snowflake ID is a timestamped ticket that also says which counter printed it, so no two counters ever hand out the same number.", "Base62, code capacity, hashing vs counters vs key services, Snowflake layout, clock issues, Bloom filters and 301 vs 302."),
  "feeds_chat": ("Push fan-out is delivering a newspaper to every subscriber's door; pull is everyone walking to the newsstand. Celebrities need the newsstand.", "Fan-out on write vs read, hybrid feeds, ranking, chat ordering and sync, presence, routing to connection servers, notifications."),
  "search_reliability": ("An inverted index is the index at the back of a book: look up the word, get the pages — no reading every page.", "Inverted indexes and ranking, autocomplete, geohash, chunked file storage, SLOs and error budgets, retry storms, and the interview framework."),
+ "low-level-design": ("Good classes are like a well-run kitchen: each station does one job, and you can add a dessert station without rebuilding the grill.", "Clarifying requirements, finding classes and methods, SOLID, composition over inheritance, state/strategy/observer/decorator/command/composite/factory, picking data structures per method, and handling concurrency (two users, one seat)."),
 },
 "engineering-toolbox": {
  "git": ("Git is a time machine for your folder: every commit is a saved snapshot, and branches are bookmarks you can move.", "Commits and branches, merge vs rebase, resolving conflicts, revert vs reset, good pull requests and what to do if you commit a secret."),

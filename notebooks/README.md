@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**114 notebooks · 778 lessons · 2280 practice questions.**
+**115 notebooks · 784 lessons · 2300 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -168,7 +168,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## System Design
 
-10 notebooks · 41 lessons · 200 questions
+11 notebooks · 47 lessons · 220 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -182,6 +182,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 8 | [URL Shortener & ID Generation](09-system-design/08_ids.ipynb) | 3 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/09-system-design/08_ids.ipynb) |
 | 9 | [News Feed, Chat & Notifications](09-system-design/09_feeds_chat.ipynb) | 3 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/09-system-design/09_feeds_chat.ipynb) |
 | 10 | [Search, Storage, Reliability & the Interview](09-system-design/10_search_reliability.ipynb) | 4 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/09-system-design/10_search_reliability.ipynb) |
+| 11 | [Low-Level Design: OOP, SOLID & Patterns](09-system-design/11_low-level-design.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/09-system-design/11_low-level-design.ipynb) |
 
 ## Engineering Toolbox
 

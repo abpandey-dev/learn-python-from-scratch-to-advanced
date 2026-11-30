@@ -6,7 +6,7 @@ A complete, interactive path for learning Python: a beginner course from the fir
 
 **Companion course:** [Data Engineering from Scratch to Advanced](https://github.com/abpandey-dev/data-engineering-from-scratch-to-advanced) covers big data (Spark, Airflow, Kafka, lakehouses, dbt, cloud) and has a [SQL IDE](https://abpandey-dev.github.io/data-engineering-from-scratch-to-advanced/ide/sql.html) with automatically checked questions.
 
-## [Teacher's Notebooks](notebooks/) — 112 notebooks · 766 lessons · 2,240 questions
+## [Teacher's Notebooks](notebooks/) — 113 notebooks · 772 lessons · 2,260 questions
 
 Every course below as Jupyter notebooks, explained the way a teacher would. Open any of them in Google Colab with nothing to install. Each has lessons with worked numbers, practice cells that check your answer, hints and two answers hidden until you want them, advice on explaining each answer aloud, and interview questions to practise. **[Start here](notebooks/00_START_HERE.ipynb)**, or see the [full list](notebooks/README.md).
 
@@ -231,9 +231,9 @@ The rounds that often decide the offer and the level. What interviewers score, t
 
 **Open it:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/behavioural/ · [Read on GitHub](behavioural/README.md)
 
-## [DSA Interview Handbook](handbook/) — 14 topics · 280 questions
+## [DSA Interview Handbook](handbook/) — 15 topics · 300 questions
 
-The 14 core DSA topics. Each topic has a **Theory** tab (definition, types, operations and their cost, pros and cons, applications, comparisons, and theory questions with model answers), a **Lessons** tab that teaches it from scratch to advanced in 5–8 short animated lessons, a one-card **Quick reference**, and the **top 20 most-asked interview questions**. Each question has a brute-force solution, the optimal solution, time and space complexity, and a step-by-step animation of the optimal code running. Search by title, LeetCode number or pattern.
+The 15 core DSA topics. Each topic has a **Theory** tab (definition, types, operations and their cost, pros and cons, applications, comparisons, and theory questions with model answers), a **Lessons** tab that teaches it from scratch to advanced in 5–8 short animated lessons, a one-card **Quick reference**, and the **top 20 most-asked interview questions**. Each question has a brute-force solution, the optimal solution, time and space complexity, and a step-by-step animation of the optimal code running. Search by title, LeetCode number or pattern.
 
 **Open it:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/ · [Full question list](handbook/README.md)
 
@@ -253,6 +253,7 @@ The 14 core DSA topics. Each topic has a **Theory** tab (definition, types, oper
 | 12 | Greedy & Intervals | merge, schedule, sweep line, two-pass |
 | 13 | Tries | prefix trees, autocomplete, Word Search II, binary XOR tries |
 | 14 | Bit Manipulation | XOR tricks, n & (n − 1), masks, prefix XOR |
+| 15 | Sorting | insertion, merge, quick and heap sort, quickselect, counting and radix sort, stability, custom comparators, counting inversions |
 
 ## Lessons
 

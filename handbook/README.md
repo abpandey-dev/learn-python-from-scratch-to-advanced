@@ -1,6 +1,6 @@
 # DSA Interview Handbook
 
-14 topics · theory with 93 theory questions · 90 lessons from basics to advanced · 280 most-asked interview questions · Python · brute force and optimal solution for each, with a step-by-step animation of the optimal one.
+15 topics · theory with 99 theory questions · 96 lessons from basics to advanced · 300 most-asked interview questions · Python · brute force and optimal solution for each, with a step-by-step animation of the optimal one.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/
 
@@ -22,6 +22,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Greedy & Intervals](#greedy-intervals) — Make the locally best choice and prove it never hurts — usually after sorting, often on intervals.
 - [Tries](#tries) — Prefix trees: share common prefixes so insert, search and 'starts with' cost O(length of the word).
 - [Bit Manipulation](#bit-manipulation) — Work on the binary digits directly: XOR cancelling, n & (n − 1), masks and per-bit counting.
+- [Sorting](#sorting) — How sorting really works and how interviews use it: insertion, merge, quick and heap sort, quickselect, counting and radix sort, stability, custom comparators, and counting inversions while you merge.
 
 ## Arrays & Hashing
 
@@ -372,6 +373,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Count Triplets That Can Form Two Arrays of Equal XOR](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/bits/count-triplets-that-can-form-two-arrays-of-equal-xor) | [1442](https://leetcode.com/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/) | Medium | Prefix XOR + index sums |
 | 19 | [XOR Queries of a Subarray](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/bits/xor-queries-of-a-subarray) | [1310](https://leetcode.com/problems/xor-queries-of-a-subarray/) | Medium | Prefix XOR |
 | 20 | [Gray Code](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/bits/gray-code) | [89](https://leetcode.com/problems/gray-code/) | Medium | i ^ (i >> 1) |
+
+## Sorting
+
+| # | Question | LeetCode | Level | Pattern |
+|---|---|---|---|---|
+| 1 | [Sort an Array](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/sort-an-array) | [912](https://leetcode.com/problems/sort-an-array/) | Medium | Merge sort |
+| 2 | [Partition Array According to Given Pivot](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/partition-array-according-to-given-pivot) | [2161](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Medium | Three-way partition |
+| 3 | [Minimum Moves to Equal Array Elements II](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/minimum-moves-to-equal-array-elements-ii) | [462](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | Quickselect the median |
+| 4 | [Count of Smaller Numbers After Self](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/count-of-smaller-numbers-after-self) | [315](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | Merge sort counts inversions |
+| 5 | [Reverse Pairs](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/reverse-pairs) | [493](https://leetcode.com/problems/reverse-pairs/) | Hard | Count before merging |
+| 6 | [Global and Local Inversions](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/global-and-local-inversions) | [775](https://leetcode.com/problems/global-and-local-inversions/) | Medium | Distance from home |
+| 7 | [Maximum Gap](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/maximum-gap) | [164](https://leetcode.com/problems/maximum-gap/) | Medium | Radix sort in linear time |
+| 8 | [Relative Sort Array](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/relative-sort-array) | [1122](https://leetcode.com/problems/relative-sort-array/) | Easy | Counting sort |
+| 9 | [Height Checker](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/height-checker) | [1051](https://leetcode.com/problems/height-checker/) | Easy | Counting sort |
+| 10 | [How Many Numbers Are Smaller Than the Current Number](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/how-many-numbers-are-smaller-than-the-current-number) | [1365](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Counting + prefix sums |
+| 11 | [H-Index](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/h-index) | [274](https://leetcode.com/problems/h-index/) | Medium | Bucket counts |
+| 12 | [Sort Array by Increasing Frequency](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/sort-array-by-increasing-frequency) | [1636](https://leetcode.com/problems/sort-array-by-increasing-frequency/) | Easy | Tuple sort key |
+| 13 | [Sort Integers by The Number of 1 Bits](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/sort-integers-by-the-number-of-1-bits) | [1356](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/) | Easy | Multi-key sort |
+| 14 | [Find the Kth Largest Integer in the Array](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/find-the-kth-largest-integer-in-the-array) | [1985](https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/) | Medium | Compare numeric strings |
+| 15 | [Shortest Unsorted Continuous Subarray](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/shortest-unsorted-continuous-subarray) | [581](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | Medium | Running max from the left, min from the right |
+| 16 | [Largest Perimeter Triangle](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/largest-perimeter-triangle) | [976](https://leetcode.com/problems/largest-perimeter-triangle/) | Easy | Sort, then check neighbours |
+| 17 | [Sort the Matrix Diagonally](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/sort-the-matrix-diagonally) | [1329](https://leetcode.com/problems/sort-the-matrix-diagonally/) | Medium | Group by i − j |
+| 18 | [Make Lexicographically Smallest Array by Swapping Elements](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/make-lexicographically-smallest-array-by-swapping-elements) | [2948](https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/) | Medium | Sort, group, redistribute |
+| 19 | [Minimum Increment to Make Array Unique](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/minimum-increment-to-make-array-unique) | [945](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | Medium | Sort, then push each up |
+| 20 | [Arithmetic Subarrays](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/handbook/#/q/sorting/arithmetic-subarrays) | [1630](https://leetcode.com/problems/arithmetic-subarrays/) | Medium | Sort each query, or check without sorting |
 
 ## Build
 

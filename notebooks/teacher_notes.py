@@ -90,6 +90,7 @@ NOTES = {
  "greedy": ("Greedy takes the best-looking step now and never looks back. It's only right when you can prove it.", "Justifying the greedy choice, interval sorting, and when greedy fails."),
  "tries": ("A trie is a tree of letters where words sharing a beginning share a path, like an autocomplete menu.", "Prefix queries and combining a trie with DFS."),
  "bits": ("A number is a row of switches, and bit tricks flip many of them in one operation.", "XOR tricks, masks, and n & (n − 1)."),
+ "sorting": ("Sorting is tidying a bookshelf: you can swap neighbours one by one, split the pile and merge, or — if you only have ten genres — just count each genre and rebuild the shelf.", "Big-O, stability and in-place for each sort, merge sort vs quicksort trade-offs, the n log n lower bound, quickselect for k-th/median, counting and radix sort, custom comparators, inversion counting during merge, and external sorting."),
 },
 "interview": {
  "sql": ("SQL describes the result you want, and the database works out how. Read a query in the order it runs, and most of the mystery goes.", "Joins and what they do to row counts, NULLs, GROUP BY vs window functions, and top-N-per-group."),

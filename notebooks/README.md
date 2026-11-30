@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**112 notebooks · 766 lessons · 2240 practice questions.**
+**113 notebooks · 772 lessons · 2260 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -116,7 +116,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## DSA Interview Handbook
 
-14 notebooks · 90 lessons · 280 questions
+15 notebooks · 96 lessons · 300 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -134,6 +134,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 12 | [Greedy & Intervals](06-dsa-interview/12_greedy.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/06-dsa-interview/12_greedy.ipynb) |
 | 13 | [Tries](06-dsa-interview/13_tries.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/06-dsa-interview/13_tries.ipynb) |
 | 14 | [Bit Manipulation](06-dsa-interview/14_bits.ipynb) | 7 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/06-dsa-interview/14_bits.ipynb) |
+| 15 | [Sorting](06-dsa-interview/15_sorting.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/06-dsa-interview/15_sorting.ipynb) |
 
 ## Interview Prep
 

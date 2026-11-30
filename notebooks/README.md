@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**109 notebooks · 751 lessons · 2180 practice questions.**
+**110 notebooks · 756 lessons · 2200 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -36,7 +36,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Python for Data Science
 
-13 notebooks · 105 lessons · 260 questions
+14 notebooks · 110 lessons · 280 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 11 | [EDA, Business KPIs & Storytelling](02-data-science/11_eda-kpis.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/11_eda-kpis.ipynb) |
 | 12 | [Time Series & Forecasting](02-data-science/12_time-series.ipynb) | 6 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/12_time-series.ipynb) |
 | 13 | [Polars & DuckDB](02-data-science/13_polars-duckdb.ipynb) | 4 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/13_polars-duckdb.ipynb) |
+| 14 | [Causal Inference & Uplift](02-data-science/14_causal-inference.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/02-data-science/14_causal-inference.ipynb) |
 
 ## Math for Data Science & ML
 

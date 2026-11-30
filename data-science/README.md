@@ -1,6 +1,6 @@
 # Python for Data Science
 
-13 topics · theory with 81 theory questions · 105 lessons from basics to advanced · 260 practice questions with answers · NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, and time series forecasting · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.
+14 topics · theory with 87 theory questions · 110 lessons from basics to advanced · 280 practice questions with answers · NumPy, Pandas, Matplotlib, Seaborn, statistics, SQL from Python, hypothesis testing, EDA and business KPIs, time series forecasting, Polars and DuckDB, and causal inference (propensity scores, DiD, IV, uplift) · every question has a plain-Python brute-force answer and an optimal vectorised or library answer, both shown running line by line, with the charts they draw.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/
 
@@ -21,6 +21,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [EDA, Business KPIs & Storytelling](#eda-business-kpis-storytelling) — Explore a new dataset systematically, turn Excel habits (VLOOKUP, pivot tables, SUMIFS, IF) into pandas, and compute the metrics businesses run on: funnels, cohorts and retention, churn, ARPU, LTV, growth, Pareto shares and what drove a change.
 - [Time Series & Forecasting](#time-series-forecasting) — Work with data ordered in time: resampling and missing dates, lags, rolling and exponential averages, trend and seasonality, autocorrelation, baseline and smoothing forecasts, autoregression, honest time-based validation, forecast errors and anomaly flags.
 - [Polars & DuckDB](#polars-duckdb) — The modern, fast way to wrangle data on one machine: Polars expressions, lazy queries, window functions, joins, pivots, rolling windows, strings, nulls, lists and dedupe — and DuckDB SQL straight on your data: HAVING, running totals and LAG, QUALIFY, FILTER, ASOF joins, lists and gap-filled dates. Every answer is also shown in plain Python.
+- [Causal Inference & Uplift](#causal-inference-uplift) — Move from 'these go together' to 'this caused that': Simpson's paradox, potential outcomes, selection bias, CUPED, adjustment for confounders, propensity scores, IPW, matching, balance and overlap, difference-in-differences, instrumental variables, regression discontinuity, and uplift models that decide whom to target.
 
 ## NumPy Basics
 
@@ -346,6 +347,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Collect Values Into Lists](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/polars-duckdb/collect-values-into-lists) | Easy | DuckDB · list and string aggregates |
 | 19 | [Fill Missing Days With Zero](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/polars-duckdb/fill-missing-days-with-zero) | Medium | DuckDB · generate_series + LEFT JOIN |
 | 20 | [Run SQL on a pandas DataFrame](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/polars-duckdb/run-sql-on-a-pandas-dataframe) | Easy | DuckDB · query DataFrames in place |
+
+## Causal Inference & Uplift
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Simpson's Paradox](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/simpsons-paradox) | Easy | When the total lies |
+| 2 | [Potential Outcomes and Selection Bias](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/potential-outcomes-and-selection-bias) | Medium | The fundamental problem |
+| 3 | [Reduce Variance With CUPED](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/reduce-variance-with-cuped) | Medium | Use last month to sharpen this month |
+| 4 | [Effect and Confidence Interval From an Experiment](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/effect-and-confidence-interval-from-an-experiment) | Easy | Randomisation makes the difference causal |
+| 5 | [Adjust by Stratifying on a Confounder](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/adjust-by-stratifying-on-a-confounder) | Medium | Compare like with like |
+| 6 | [The Adjustment Formula (do-operator)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/the-adjustment-formula-do-operator) | Medium | P(y | do(t)) is not P(y | t) |
+| 7 | [Regression Adjustment](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/regression-adjustment) | Medium | Control for the confounder in a model |
+| 8 | [Estimate Propensity Scores](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/estimate-propensity-scores) | Easy | How likely was each kind of person to be treated? |
+| 9 | [Inverse Propensity Weighting](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/inverse-propensity-weighting) | Medium | Re-weight to a fair comparison |
+| 10 | [Propensity Score Matching](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/propensity-score-matching) | Medium | Find each treated unit a twin |
+| 11 | [Check Covariate Balance](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/check-covariate-balance) | Easy | Standardised mean difference |
+| 12 | [Check Overlap (Positivity)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/check-overlap-positivity) | Easy | No comparison without similar people |
+| 13 | [Difference-in-Differences](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/difference-in-differences) | Easy | Subtract the trend everyone shared |
+| 14 | [Test Parallel Pre-Trends](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/test-parallel-pre-trends) | Medium | DiD's key assumption |
+| 15 | [DiD as a Regression](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/did-as-a-regression) | Medium | The interaction term is the effect |
+| 16 | [Instrumental Variables: the Wald Estimator](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/instrumental-variables-the-wald-estimator) | Medium | Use a nudge that only works through the treatment |
+| 17 | [IV vs OLS With a Hidden Confounder](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/iv-vs-ols-with-a-hidden-confounder) | Hard | Two-stage least squares in one line |
+| 18 | [Regression Discontinuity](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/regression-discontinuity) | Hard | A jump at the cutoff |
+| 19 | [Uplift by Segment (T-Learner)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/uplift-by-segment-t-learner) | Medium | Target the persuadable, not the sure things |
+| 20 | [Evaluate Uplift With a Qini Curve](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/data-science/#/q/causal-inference/evaluate-uplift-with-a-qini-curve) | Hard | Did the model rank people well? |
 
 ## Build
 

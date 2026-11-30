@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Six-Week Interview Sprint · Learn Python</title>
+<meta name="description" content="A day-by-day six-week practice plan for data, ML and AI-engineer interviews, linked to every course on this site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a training log — summary strip, week selector, then one week's seven days as a stacked schedule. */
+:root {
+  --bg: #f4f6fa;
+  --surface: #ffffff;
+  --ink: #141a2b;
+  --muted: #5b6478;
+  --line: #dde2ec;
+  --accent: #3347d6;
+  --accent-soft: #e6e9fb;
+  --today: #fff6dc;
+  --today-line: #e5b53d;
+  --done: #1f8a5b;
+  --k-dsa: #3347d6; --k-sql: #0d8a86; --k-ml: #7a3fd1; --k-ai: #b13ea4; --k-design: #b8740a;
+  --k-talk: #c23d5a; --k-mock: #c0392b; --k-build: #1f8a5b; --k-review: #5b6478;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1320; --surface: #171c2d; --ink: #e8ebf4; --muted: #9aa3ba; --line: #2a3148;
+  --accent: #8796ff; --accent-soft: #232a4a; --today: #2b2614; --today-line: #c99a2e; --done: #4fc48d;
+  --k-dsa: #8796ff; --k-sql: #3cc2bd; --k-ml: #b28cf2; --k-ai: #e07bd4; --k-design: #e0a64a;
+  --k-talk: #ef7f97; --k-mock: #f07063; --k-build: #4fc48d; --k-review: #9aa3ba; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1320; --surface: #171c2d; --ink: #e8ebf4; --muted: #9aa3ba; --line: #2a3148;
+  --accent: #8796ff; --accent-soft: #232a4a; --today: #2b2614; --today-line: #c99a2e; --done: #4fc48d;
+  --k-dsa: #8796ff; --k-sql: #3cc2bd; --k-ml: #b28cf2; --k-ai: #e07bd4; --k-design: #e0a64a;
+  --k-talk: #ef7f97; --k-mock: #f07063; --k-build: #4fc48d; --k-review: #9aa3ba; color-scheme: dark }
+
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 48px }
+.wrap { max-width: 980px; margin: 0 auto; display: grid; gap: 20px }
+h1, h2, h3 { font-family: var(--font-display); margin: 0; text-wrap: balance }
+h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); letter-spacing: -0.01em }
+.lede { color: var(--muted); max-width: 68ch; margin: 6px 0 0 }
+a { color: var(--accent) }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; min-width: 0 }
+.stat .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted) }
+.stat .value { font-family: var(--font-display); font-size: 1.5rem; font-variant-numeric: tabular-nums }
+.bar { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden }
+.bar > span { display: block; height: 100%; background: var(--done); width: 0; transition: width .3s }
+.stat input[type=date] { font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; width: 100% }
+.save { font-size: 0.78rem; color: var(--muted) }
+
+.weeks { display: flex; flex-wrap: wrap; gap: 8px }
+.weeks button { font: 600 0.9rem var(--font-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 99px; padding: 6px 14px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center }
+.weeks button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--bg) }
+.weeks .pct { font-family: var(--font-mono); font-size: 0.75rem; opacity: .85 }
+
+.week-head { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: grid; gap: 8px }
+.week-head .eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 600 }
+.week-head p { margin: 0; color: var(--muted); max-width: 72ch }
+
+.days { display: grid; gap: 12px }
+.day { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; min-width: 0 }
+.day.is-today { background: var(--today); border-color: var(--today-line) }
+.day-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; justify-content: space-between }
+.day-head h3 { font-size: 1.02rem }
+.day-head .meta { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted) }
+.today-tag { font: 600 0.7rem var(--font-body); text-transform: uppercase; letter-spacing: .08em; color: var(--today-line); margin-left: 8px }
+
+.task { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: start; padding: 6px 0; border-top: 1px solid var(--line) }
+.task:first-of-type { border-top: 0 }
+.task input[type=checkbox] { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--done); cursor: pointer }
+.task .body { min-width: 0; display: grid; gap: 2px }
+.task .text { overflow-wrap: anywhere }
+.task.done .text { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line) }
+.chip { font: 600 0.68rem var(--font-body); text-transform: uppercase; letter-spacing: .06em; padding: 1px 7px; border-radius: 99px;
+  border: 1px solid currentColor; justify-self: start }
+.k-DSA { color: var(--k-dsa) } .k-SQL { color: var(--k-sql) } .k-ML { color: var(--k-ml) } .k-AI { color: var(--k-ai) }
+.k-Design { color: var(--k-design) } .k-Talk { color: var(--k-talk) } .k-Mock { color: var(--k-mock) } .k-Build { color: var(--k-build) } .k-Review { color: var(--k-review) }
+.task .mins { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); white-space: nowrap }
+.task .links { font-size: 0.82rem; display: flex; flex-wrap: wrap; gap: 4px 12px }
+.score { font-size: 0.82rem; color: var(--muted); display: flex; gap: 6px; align-items: center; flex-wrap: wrap }
+.score select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 2px 4px }
+
+.notes { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px }
+.notes textarea { width: 100%; min-height: 90px; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical }
+.rules { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px }
+.rules h2 { font-size: 1.05rem; margin-bottom: 6px }
+.rules ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; color: var(--muted) }
+.rules b { color: var(--ink) }
+@media (prefers-reduced-motion: reduce) { .bar > span { transition: none } }
+.back { font-size: 0.9rem }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="../">← All courses</a>
+    <h1>Six-Week Interview Sprint</h1>
+    <p class="lede">A daily plan for data, ML and AI-engineer interviews, built on the courses on this site. It fits around a full-time job: weekdays take about 90 minutes, Saturday about 3 hours (a mock interview plus your project), Sunday about 90 minutes of review. Tick tasks as you finish them — your progress stays in this browser.</p>
+  </header>
+
+  <section class="summary" aria-label="Progress">
+    <div class="stat">
+      <span class="label">Overall</span>
+      <span class="value" id="overallPct">0%</span>
+      <div class="bar"><span id="overallBar"></span></div>
+    </div>
+    <div class="stat">
+      <span class="label">Today</span>
+      <span class="value" id="todayLabel">—</span>
+      <span class="save" id="todaySub"></span>
+    </div>
+    <div class="stat">
+      <label class="label" for="startDate">Start date (a Monday)</label>
+      <input type="date" id="startDate">
+      <span class="save" id="saveState">Saved in this browser</span>
+    </div>
+    <div class="stat">
+      <span class="label">Mock average</span>
+      <span class="value" id="mockAvg">—</span>
+      <span class="save">self-scored, out of 5</span>
+    </div>
+  </section>
+
+  <nav class="weeks" id="weekNav" aria-label="Weeks"></nav>
+
+  <section class="week-head" id="weekHead"></section>
+  <section class="days" id="days"></section>
+
+  <section class="notes">
+    <label for="weekNotes"><h2 style="font-size:1.05rem">Notes for this week</h2></label>
+    <textarea id="weekNotes" placeholder="Questions you missed, patterns to redo on Sunday, feedback from mocks…"></textarea>
+  </section>
+
+  <section class="rules">
+    <h2>How to run each session</h2>
+    <ul>
+      <li><b>DSA:</b> 25 minutes per Medium before opening a hint. Say the brute force and its cost out loud first, then improve it. If you fail, mark it and redo it on Sunday from a blank editor.</li>
+      <li><b>Concepts:</b> read the lessons, then answer the topic's "theory questions" out loud before revealing the model answer.</li>
+      <li><b>Mocks:</b> timed, camera or a friend if possible, no notes. Score yourself 1–5 on clarity, correctness and time; write one fix in the notes.</li>
+      <li><b>Project:</b> one capstone you can explain end to end — problem, design, trade-offs, numbers, what you'd do next.</li>
+      <li><b>Miss a day?</b> Don't double up. Move on and use Sunday's review slot to catch up the DSA only.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+const BASE = "../";
+const L = (book, topic) => BASE + book + "/#/t/" + topic;
+const HB = (t) => L("handbook", t);
+const IV = (t) => L("interview", t);
+const DS = (t) => L("data-science", t);
+const ML = (t) => L("ml", t);
+const DL = (t) => L("deep-learning", t);
+const AI = (t) => L("ai-engineering", t);
+const SD = (t) => L("system-design", t);
+const BEH = BASE + "behavioural/";
+const PROJ = BASE + "projects/";
+const IDE = BASE + "ide/";
+const DEPLOY = "https://github.com/abpandey-dev/learn-python-from-scratch-to-advanced/tree/main/deploy-lab";
+
+// [kind, text, minutes, [[label, url], ...]]
+const WEEKS = [
+  { theme: "Baseline and foundations", goal: "Find your starting level, warm up the patterns that show up most, and pick your capstone project.",
+    days: [
+      [["DSA", "Arrays & Hashing: questions 1–3, untimed. Note how long each took — this is your baseline.", 45, [["Arrays & Hashing", HB("arrays")]]],
+       ["Talk", "Draft your 'tell me about yourself' (60–90 seconds) for the role you're targeting.", 25, [["Behavioural guide", BEH]]],
+       ["Review", "Skim the handbook's quick reference for Arrays and Two Pointers.", 20, [["Two Pointers", HB("two-pointers")]]]],
+      [["DSA", "Arrays & Hashing: questions 4–6, 25 minutes each.", 60, [["Arrays & Hashing", HB("arrays")]]],
+       ["Concept", "Advanced Python: mutable defaults, closures, decorators (questions 1–7).", 30, [["Advanced Python", IV("python-advanced")]]]],
+      [["DSA", "Two Pointers: questions 1–3.", 60, [["Two Pointers", HB("two-pointers")]]],
+       ["SQL", "SQL for Interviews: questions 1–7 (filters, groups, joins, self join).", 30, [["SQL for Interviews", IV("sql")]]]],
+      [["DSA", "Sliding Window: questions 1–3.", 60, [["Sliding Window", HB("sliding-window")]]],
+       ["SQL", "SQL for Interviews: questions 8–14 (duplicates, ranking, top-N, running totals).", 30, [["SQL for Interviews", IV("sql")]]]],
+      [["DSA", "Stack & Queue: questions 1–2.", 40, [["Stack & Queue", HB("stack-queue")]]],
+       ["Concept", "Hypothesis testing: lessons, then questions 1–6 (z, t, Welch, A/B on conversion).", 30, [["Hypothesis Testing", DS("hypothesis-testing")]]],
+       ["Talk", "Write STAR stories 1–2: a problem you solved that mattered, and something you automated or improved.", 20, [["Behavioural guide", BEH]]]],
+      [["Mock", "Mock 1 (baseline): 2 Medium DSA in 50 minutes + 5 SQL questions in 30 minutes. Score yourself.", 80, [["Open the IDE", IDE]], true],
+       ["Build", "Choose your capstone (RAG support assistant or MCP multi-agent assistant) and run its notebook end to end.", 90, [["Projects", PROJ]]]],
+      [["Review", "Redo every question you failed this week from a blank editor.", 60, [["Handbook", BASE + "handbook/"]]],
+       ["Talk", "Answer the Arrays and SQL theory questions out loud.", 20, [["SQL theory", IV("sql")]]],
+       ["Review", "Write this week's notes: what was slow, what to redo.", 10, []]]
+    ] },
+  { theme: "Core DSA, SQL depth and experiments", goal: "Cover the most-asked DSA patterns and the analytics round: window functions, database objects, A/B tests and metric cases.",
+    days: [
+      [["DSA", "Binary Search: questions 1–3.", 60, [["Binary Search", HB("binary-search")]]],
+       ["Concept", "Statistics & A/B Testing: questions 1–7.", 30, [["Stats & A/B", IV("stats-ab")]]]],
+      [["DSA", "Linked List: questions 1–3.", 60, [["Linked List", HB("linked-list")]]],
+       ["Concept", "Statistics & A/B Testing: questions 8–14 (power, sample size, peeking).", 30, [["Stats & A/B", IV("stats-ab")]]]],
+      [["DSA", "Trees & BST: questions 1–3.", 60, [["Trees & BST", HB("trees")]]],
+       ["SQL", "SQL Beyond SELECT: questions 1–7 (constraints, cascades, views, triggers).", 30, [["SQL Beyond SELECT", IV("sql-objects")]]]],
+      [["DSA", "Trees: questions 4–5, then Heap question 1.", 60, [["Trees & BST", HB("trees")], ["Heap", HB("heap")]]],
+       ["Talk", "Product sense: answer 'revenue fell 8% — why?' out loud using the 5-step structure, then do questions 1–4.", 30, [["Product Sense", DS("product-sense")]]]],
+      [["DSA", "Heap / Priority Queue: questions 2–4.", 60, [["Heap", HB("heap")]]],
+       ["Talk", "STAR stories 3–5: a conflict, a failure, and ownership beyond your role.", 30, [["Behavioural guide", BEH]]]],
+      [["Mock", "Mock 2: a metric-drop case out loud (20 min) + 5 SQL window-function questions (30 min) + 2 Medium DSA (50 min).", 100, [["Product Sense", DS("product-sense")], ["IDE", IDE]], true],
+       ["Build", "Capstone: add an evaluation set and measure answer quality (retrieval recall, faithfulness).", 80, [["Observability & Evals", AI("observability")]]]],
+      [["Review", "Redo this week's failed questions.", 45, []],
+       ["Concept", "Bayesian A/B testing: questions 1–5 (Beta updates, credible intervals, P(B beats A)).", 30, [["Bayesian Statistics", DS("bayes-sampling")]]],
+       ["Review", "Week notes.", 10, []]]
+    ] },
+  { theme: "Advanced DSA and machine learning", goal: "Graphs, backtracking and DP, plus the ML round: evaluation, model choice and ML system design.",
+    days: [
+      [["DSA", "Backtracking: questions 1–3.", 60, [["Backtracking", HB("backtracking")]]],
+       ["ML", "Model evaluation: lessons, then questions 1–5 (metrics, leakage, cross-validation).", 30, [["Evaluation", ML("evaluation")]]]],
+      [["DSA", "Graphs: questions 1–3 (BFS, DFS, islands).", 60, [["Graphs", HB("graphs")]]],
+       ["Talk", "Trees and ensembles: answer the theory questions out loud (bagging vs boosting, overfitting).", 30, [["Ensembles", ML("ensembles")]]]],
+      [["DSA", "Graphs: topological sort, Dijkstra, union-find (2 questions).", 60, [["Graphs", HB("graphs")]]],
+       ["ML", "ML System Design: questions 1–7 (framework, sizing, leakage, calibration).", 30, [["ML System Design", IV("ml-system-design")]]]],
+      [["DSA", "Dynamic Programming: 1-D questions 1–3.", 60, [["Dynamic Programming", HB("dp")]]],
+       ["ML", "ML System Design: walkthroughs (recommender, fraud, LLM assistant).", 30, [["ML System Design", IV("ml-system-design")]]]],
+      [["DSA", "DP 2-D: 2 questions, then 1 Greedy/Intervals question.", 60, [["Dynamic Programming", HB("dp")], ["Greedy & Intervals", HB("greedy")]]],
+       ["Talk", "Project deep dive: explain your capstone in 5 minutes — problem, design, trade-offs, numbers.", 30, [["Behavioural guide", BEH]]]],
+      [["Mock", "Mock 3: ML system design out loud, 45 min ('design a fraud detector' or 'a recommender') + 2 Medium DSA on graphs/DP.", 100, [["ML System Design", IV("ml-system-design")]], true],
+       ["Build", "Capstone: write the README — architecture diagram, results table, limitations.", 80, [["Projects", PROJ]]]],
+      [["Review", "Revision drill: redo the 5 hardest questions so far, timed.", 60, []],
+       ["Review", "Week notes.", 10, []]]
+    ] },
+  { theme: "AI engineering core", goal: "The round that decides AI-engineer offers: transformers, LLM apps, RAG, agents and MCP, evals, serving and async code.",
+    days: [
+      [["DSA", "2 mixed Medium questions (Tries, Intervals).", 45, [["Tries", HB("tries")], ["Greedy & Intervals", HB("greedy")]]],
+       ["AI", "Attention & Transformers: lessons, then questions 1–6.", 45, [["Attention & Transformers", DL("attention")]]]],
+      [["DSA", "2 Medium questions (Bit Manipulation, Sorting).", 45, [["Bits", HB("bits")], ["Sorting", HB("sorting")]]],
+       ["AI", "Building With LLMs + RAG: questions 1–8 across both (structured output, chunking, hybrid search, re-ranking).", 45, [["LLM apps", DL("llm-apps")], ["RAG", DL("rag")]]]],
+      [["DSA", "2 Medium questions from your weakest topic so far.", 45, []],
+       ["AI", "MCP and multi-agent orchestration: lessons, then questions 1–6.", 45, [["MCP", AI("mcp")], ["Multi-agent", AI("multi-agent")]]]],
+      [["DSA", "2 Medium questions (Math & Matrix).", 45, [["Math & Matrix", HB("math-matrix")]]],
+       ["AI", "Evals, tracing and serving: questions 1–6 in each (LLM-as-judge, latency, batching, KV cache).", 45, [["Observability", AI("observability")], ["Serving", AI("serving")]]]],
+      [["DSA", "1 Hard question, 40 minutes.", 40, [["Handbook", BASE + "handbook/"]]],
+       ["AI", "Concurrency & async Python: questions 1–10 and the asyncio lesson (semaphores, TaskGroup, blocking calls).", 50, [["Concurrency", IV("concurrency")]]]],
+      [["Mock", "Mock 4: design a RAG support assistant out loud (45 min) + code a rate-limited async LLM caller in the IDE (30 min).", 90, [["RAG", DL("rag")], ["IDE", IDE]], true],
+       ["Build", "Capstone: ship it with the deploy lab — FastAPI, Docker, CI. Add a short demo GIF.", 90, [["Deploy lab", DEPLOY]]]],
+      [["Review", "Fine-tuning (LoRA, QLoRA, DPO): answer the theory questions out loud.", 30, [["Fine-tuning", AI("fine-tuning")]]],
+       ["Review", "Redo failed questions and write week notes.", 50, []]]
+    ] },
+  { theme: "System design: high and low level", goal: "Design rounds: estimation, the building blocks, full designs and class design, plus OS and networking basics.",
+    days: [
+      [["DSA", "2 Medium questions, mixed topics.", 45, []],
+       ["Design", "Estimation and caching: lessons, then questions 1–5 in each.", 45, [["Estimation", SD("estimation")], ["Caching", SD("caching")]]]],
+      [["DSA", "2 Medium questions, mixed topics.", 45, []],
+       ["Design", "Databases & sharding, queues & streams: questions 1–5 in each.", 45, [["Databases", SD("databases")], ["Queues", SD("queues")]]]],
+      [["DSA", "2 Medium questions, mixed topics.", 45, []],
+       ["Design", "APIs & rate limiting, consistency: questions 1–5 in each.", 45, [["APIs", SD("apis")], ["Consistency", SD("consistency")]]]],
+      [["DSA", "2 Medium questions, mixed topics.", 45, []],
+       ["Design", "Low-level design: parking lot, vending machine, undo/redo editor, Splitwise.", 45, [["Low-Level Design", SD("low-level-design")]]]],
+      [["DSA", "2 Medium questions, mixed topics.", 45, []],
+       ["Talk", "OS & networking: answer the theory questions out loud, including 'what happens when you type a URL'.", 45, [["OS & Networking", IV("os-networking")]]]],
+      [["Mock", "Mock 5: high-level design 'chat app' or 'news feed' (45 min) + low-level design of a booking system in the IDE (45 min).", 100, [["Feeds & Chat", SD("feeds_chat")], ["Low-Level Design", SD("low-level-design")]], true],
+       ["Build", "Capstone polish: metrics, cost per query, failure modes. Write 2–3 resume bullets with numbers.", 80, [["Projects", PROJ]]]],
+      [["Review", "Distributed training and serving: theory questions out loud (DDP vs FSDP, KV cache, batching).", 30, [["Distributed Training", DL("distributed-training")]]],
+       ["Review", "Redo failed questions and write week notes.", 50, []]]
+    ] },
+  { theme: "Interview simulation and polish", goal: "Rehearse full loops under time pressure, fix weak spots from your notes, and finish the story you'll tell.",
+    days: [
+      [["Mock", "Coding round: 2 Medium questions, 40 minutes total, talking throughout.", 45, [["IDE", IDE]], true],
+       ["SQL", "3 SQL questions you got wrong earlier, timed.", 25, []],
+       ["Talk", "Two STAR stories, timed at 2 minutes each.", 20, [["Behavioural guide", BEH]]]],
+      [["DSA", "Weak-area redo: 3 questions picked from your notes.", 60, []],
+       ["ML", "Rapid fire: 15 ML theory questions out loud (overfitting, metrics, leakage, bias–variance).", 30, [["Evaluation", ML("evaluation")]]]],
+      [["Mock", "AI system design: an agent with tools, guardrails and evals (45 min), out loud.", 50, [["Shipping AI Products", AI("shipping")]], true],
+       ["Build", "Final resume and project README review.", 40, []]],
+      [["DSA", "3 random questions from any topic, timed.", 60, [["Handbook", BASE + "handbook/"]]],
+       ["Concept", "Rapid round: Advanced Python and Concurrency theory questions.", 30, [["Advanced Python", IV("python-advanced")], ["Concurrency", IV("concurrency")]]]],
+      [["Talk", "Behavioural: run the guide's timed practice drill end to end.", 45, [["Behavioural guide", BEH]]],
+       ["Build", "Update your job-portal profiles and GitHub README with the capstone and its numbers.", 45, []]],
+      [["Mock", "Final loop: DSA (45) → SQL/ML (45) → system design (45) → behavioural (30), with short breaks. Score each round.", 180, [["IDE", IDE]], true]],
+      [["Review", "Light review only: read your week notes and the quick references. Rest.", 45, []],
+       ["Review", "Decide next steps: which roles to apply for and which topics to keep warm.", 20, []]]
+    ] }
+];
+const DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+
+function thisMonday() { const n = new Date(); const d = new Date(n.getFullYear(), n.getMonth(), n.getDate()); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
+const state = { start: thisMonday(), done: {}, scores: {}, notes: {} };
+let week = 0, db = null, docRef = null, saveTimer = null, lastSaved = "";
+
+const $ = (id) => document.getElementById(id);
+const tid = (w, d, t) => `w${w + 1}d${d + 1}t${t + 1}`;
+function allTasks() { const out = []; WEEKS.forEach((W, w) => W.days.forEach((D, d) => D.forEach((T, t) => out.push({ id: tid(w, d, t), w, mock: !!T[4] })))); return out; }
+
+function parseDate(s) { const [y, m, d] = (s || "").split("-").map(Number); return y ? new Date(y, m - 1, d) : null; }
+function dayIndex() {
+  const s = parseDate(state.start); if (!s) return -1;
+  const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.round((today - s) / 86400000);
+}
+function fmtDate(w, d) {
+  const s = parseDate(state.start); if (!s) return "";
+  const x = new Date(s); x.setDate(x.getDate() + w * 7 + d);
+  return x.toLocaleDateString(undefined, { day: "numeric", month: "short" });
+}
+
+function renderSummary() {
+  const tasks = allTasks(); const done = tasks.filter(t => state.done[t.id]).length;
+  const pct = Math.round(done / tasks.length * 100);
+  $("overallPct").textContent = pct + "%"; $("overallBar").style.width = pct + "%";
+  const i = dayIndex();
+  if (i < 0) { $("todayLabel").textContent = "Not started"; $("todaySub").textContent = "Starts " + fmtDate(0, 0); }
+  else if (i >= 42) { $("todayLabel").textContent = "Finished"; $("todaySub").textContent = "Six weeks complete"; }
+  else { $("todayLabel").textContent = `Week ${Math.floor(i / 7) + 1} · ${DAY_NAMES[i % 7].slice(0, 3)}`; $("todaySub").textContent = WEEKS[Math.floor(i / 7)].theme; }
+  const sc = Object.values(state.scores).filter(v => v > 0);
+  $("mockAvg").textContent = sc.length ? (sc.reduce((a, b) => a + b, 0) / sc.length).toFixed(1) : "—";
+  $("startDate").value = state.start || "";
+}
+
+function renderNav() {
+  const nav = $("weekNav"); nav.textContent = "";
+  WEEKS.forEach((W, w) => {
+    const ids = allTasks().filter(t => t.w === w); const p = Math.round(ids.filter(t => state.done[t.id]).length / ids.length * 100);
+    const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-pressed", String(w === week));
+    b.textContent = "Week " + (w + 1); const s = document.createElement("span"); s.className = "pct"; s.textContent = p + "%"; b.append(s);
+    b.onclick = () => { week = w; render(); }; nav.append(b);
+  });
+}
+
+function renderWeek() {
+  const W = WEEKS[week];
+  const head = $("weekHead"); head.textContent = "";
+  const e = document.createElement("span"); e.className = "eyebrow"; e.textContent = `Week ${week + 1} of 6 · ${fmtDate(week, 0)} – ${fmtDate(week, 6)}`;
+  const h = document.createElement("h2"); h.textContent = W.theme;
+  const p = document.createElement("p"); p.textContent = W.goal;
+  head.append(e, h, p);
+
+  const days = $("days"); days.textContent = ""; const ti = dayIndex();
+  W.days.forEach((D, d) => {
+    const card = document.createElement("article"); card.className = "day";
+    if (ti === week * 7 + d) card.classList.add("is-today");
+    const dh = document.createElement("div"); dh.className = "day-head";
+    const h3 = document.createElement("h3"); h3.textContent = DAY_NAMES[d];
+    if (ti === week * 7 + d) { const tg = document.createElement("span"); tg.className = "today-tag"; tg.textContent = "Today"; h3.append(tg); }
+    const mins = D.reduce((a, T) => a + T[2], 0);
+    const meta = document.createElement("span"); meta.className = "meta";
+    meta.textContent = `${fmtDate(week, d)} · ${Math.floor(mins / 60)}h ${String(mins % 60).padStart(2, "0")}m`;
+    dh.append(h3, meta); card.append(dh);
+    D.forEach((T, t) => {
+      const id = tid(week, d, t); const [kind, text, m, links, isMock] = T;
+      const row = document.createElement("div"); row.className = "task" + (state.done[id] ? " done" : "");
+      const cb = document.createElement("input"); cb.type = "checkbox"; cb.id = "cb-" + id; cb.checked = !!state.done[id];
+      cb.setAttribute("aria-label", text);
+      cb.onchange = () => { if (cb.checked) state.done[id] = true; else delete state.done[id]; queueSave(); render(); };
+      const body = document.createElement("div"); body.className = "body";
+      const chip = document.createElement("span"); chip.className = "chip k-" + (kind === "Concept" ? "ML" : kind); chip.textContent = kind;
+      const tx = document.createElement("label"); tx.className = "text"; tx.htmlFor = cb.id; tx.textContent = text;
+      body.append(chip, tx);
+      if (links.length) {
+        const ls = document.createElement("div"); ls.className = "links";
+        links.forEach(([label, url]) => { const a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = label + " ↗"; ls.append(a); });
+        body.append(ls);
+      }
+      if (isMock) {
+        const sc = document.createElement("div"); sc.className = "score";
+        const lb = document.createElement("label"); lb.htmlFor = "sc-" + id; lb.textContent = "Self-score";
+        const sel = document.createElement("select"); sel.id = "sc-" + id;
+        ["—", "1", "2", "3", "4", "5"].forEach((v, i) => { const o = document.createElement("option"); o.value = String(i); o.textContent = v; sel.append(o); });
+        sel.value = String(state.scores[id] || 0);
+        sel.onchange = () => { const v = Number(sel.value); if (v) state.scores[id] = v; else delete state.scores[id]; queueSave(); renderSummary(); };
+        sc.append(lb, sel); body.append(sc);
+      }
+      const mn = document.createElement("span"); mn.className = "mins"; mn.textContent = m + " min";
+      row.append(cb, body, mn); card.append(row);
+    });
+    days.append(card);
+  });
+  $("weekNotes").value = state.notes["w" + (week + 1)] || "";
+}
+
+function render() { renderSummary(); renderNav(); renderWeek(); }
+
+function snapshotJSON() { return JSON.stringify({ start: state.start, done: state.done, scores: state.scores, notes: state.notes }); }
+function queueSave() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(save, 600);
+  $("saveState").textContent = "Saving…";
+}
+async function save() {
+  const json = snapshotJSON(); if (json === lastSaved) { $("saveState").textContent = savedLabel(); return; }
+  try {
+    if (docRef) await docRef.set(JSON.parse(json));
+    else localStorage.setItem("interview-sprint", json);
+    lastSaved = json; $("saveState").textContent = savedLabel();
+  } catch (e) { $("saveState").textContent = "Couldn't save — your last change will retry on the next tick."; }
+}
+function savedLabel() { return "Saved in this browser"; }
+function applyData(d) {
+  if (!d) return;
+  if (typeof d.start === "string") state.start = d.start;
+  state.done = d.done || {}; state.scores = d.scores || {}; state.notes = d.notes || {};
+}
+
+$("startDate").onchange = (e) => { state.start = e.target.value; queueSave(); jumpToToday(); render(); };
+$("weekNotes").oninput = (e) => { state.notes["w" + (week + 1)] = e.target.value; queueSave(); };
+
+function jumpToToday() { const i = dayIndex(); week = i >= 0 && i < 42 ? Math.floor(i / 7) : (i >= 42 ? 5 : 0); }
+
+try { const local = localStorage.getItem("interview-sprint"); if (local) applyData(JSON.parse(local)); } catch (e) {}
+jumpToToday(); render();
+
+</script>
+</body>
+</html>

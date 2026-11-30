@@ -236,6 +236,12 @@ The interview topics the other courses leave out. Each topic has a **Theory** ta
 | 7 | OS & Networking Fundamentals | FCFS vs SJF, page replacement and Belady's anomaly, address translation, TLB, banker's algorithm, memory allocation, disk scheduling, process states, fork(); subnets, longest-prefix routing, TCP handshake, bandwidth-delay product, congestion control, HTTPS/QUIC round trips, DNS caching, HTTP parsing, checksums, fragmentation |
 | 8 | SQL Beyond SELECT: Schema, Views, Triggers & Procedures | constraints and cascades, views and materialised views, soft deletes, audit and stock triggers, UDFs and custom aggregates, stored-procedure transactions, savepoints, generated columns, the leftmost-prefix rule, normalisation and functional dependencies, JSON columns, isolation levels, partitioning, id reuse |
 
+## [Six-Week Interview Sprint](practice-plan/) — a day-by-day practice plan
+
+A six-week plan that turns these courses into interview practice, sized for someone with a full-time job: about 90 minutes on weekdays (DSA plus one concept topic), a timed mock interview and capstone work on Saturdays, and review on Sundays. Weeks cover foundations, core DSA and SQL, advanced DSA and ML, AI engineering, system design, and full interview simulations. Every task links to the right topic; tick tasks off and score your mocks as you go.
+
+**Open it:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/practice-plan/ · [Read on GitHub](practice-plan/README.md)
+
 ## [Behavioural Interviews](behavioural/) — a guide, 66 questions and a practice drill
 
 The rounds that often decide the offer and the level. What interviewers score, the STAR method with a weak and a strong answer side by side, "tell me about yourself" for freshers, career switchers and experienced engineers, how to build a story bank, the project deep dive, tricky questions (weakness, failure, gaps, why leaving), questions to ask, salary and offers, role-specific questions for software, data and ML/AI engineers, and a two-week plan. The web page has a **timed practice drill** with a self-scoring checklist.

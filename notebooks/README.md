@@ -1,6 +1,6 @@
 # Notebooks: learn it, practise it, explain it
 
-**110 notebooks · 756 lessons · 2200 practice questions.**
+**111 notebooks · 761 lessons · 2220 practice questions.**
 
 Every course on the site as Jupyter notebooks, written the way a teacher would explain it. **[Start here](00_START_HERE.ipynb)** ([open in Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/00_START_HERE.ipynb)).
 
@@ -95,7 +95,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 
 ## Deep Learning & LLMs
 
-12 notebooks · 91 lessons · 240 questions
+13 notebooks · 96 lessons · 260 questions
 
 | # | Topic | Lessons | Questions | Open |
 |---|---|---|---|---|
@@ -111,6 +111,7 @@ No installation is needed: open any notebook in Colab and run the first cell. Or
 | 10 | [Agents, Evals & Production](05-deep-learning-llms/10_agents-production.ipynb) | 10 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/10_agents-production.ipynb) |
 | 11 | [Generative Models: Autoencoders, VAEs, GANs & Diffusion](05-deep-learning-llms/11_generative.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/11_generative.ipynb) |
 | 12 | [Reinforcement Learning: Bandits to RLHF](05-deep-learning-llms/12_reinforcement.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/12_reinforcement.ipynb) |
+| 13 | [Computer Vision: Segmentation, Detection & Beyond](05-deep-learning-llms/13_computer-vision.ipynb) | 5 | 20 | [Colab](https://colab.research.google.com/github/abpandey-dev/learn-python-from-scratch-to-advanced/blob/main/notebooks/05-deep-learning-llms/13_computer-vision.ipynb) |
 
 ## DSA Interview Handbook
 

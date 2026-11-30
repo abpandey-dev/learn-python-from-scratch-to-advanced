@@ -1,6 +1,6 @@
 # Deep Learning & LLMs
 
-12 topics · theory with 63 theory questions · 91 lessons from basics to advanced · 240 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), and reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
+13 topics · theory with 69 theory questions · 96 lessons from basics to advanced · 260 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF), and computer vision (segmentation, detection, keypoints, Grad-CAM, CLIP) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/
 
@@ -20,6 +20,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Agents, Evals & Production](#agents-evals-production) — Taking LLMs to production: agent loops and their guard rails, evaluation metrics and comparing models fairly, latency, cost, rate limiting, safety checks, quantisation, fine-tuning and monitoring drift.
 - [Generative Models: Autoencoders, VAEs, GANs & Diffusion](#generative-models-autoencoders-vaes-gans-diffusion) — How models create new images, audio and data: autoencoders and reconstruction error, transposed convolutions, the VAE's reparameterisation trick, KL term and latent interpolation, GAN losses, vanishing gradients, mode collapse and the optimal discriminator, and diffusion — noise schedules, the forward jump, predicting noise, DDPM and DDIM steps, classifier-free guidance — plus FID and why Stable Diffusion works in a latent space.
 - [Reinforcement Learning: Bandits to RLHF](#reinforcement-learning-bandits-to-rlhf) — Learning by trial and error: exploration with ε-greedy and UCB, regret, discounted returns, Bellman equations, policy evaluation, value and policy iteration, Monte Carlo, TD(0), Q-learning vs SARSA, replay buffers, policy gradients, advantages and GAE, PPO's clipped objective, and the reward models behind RLHF.
+- [Computer Vision: Segmentation, Detection & Beyond](#computer-vision-segmentation-detection-beyond) — What computer-vision interviews test: segmentation metrics (pixel accuracy, mIoU, Dice), masks, connected components and RLE, preprocessing and augmentation with boxes, YOLO letterboxing, U-Net shapes, receptive fields, dilated convolutions, anchors and box offsets, focal loss, detection mAP, keypoint heatmaps, Grad-CAM and CLIP zero-shot classification.
 
 ## Tensors & Layers
 
@@ -320,6 +321,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Generalised Advantage Estimation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/generalised-advantage-estimation) | Hard | Blend one-step and long-run advantages |
 | 19 | [PPO's Clipped Objective](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/ppos-clipped-objective) | Medium | Don't move the policy too far at once |
 | 20 | [Train a Reward Model for RLHF](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/reinforcement/train-a-reward-model-for-rlhf) | Medium | Learn from human preferences |
+
+## Computer Vision: Segmentation, Detection & Beyond
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Pixel Accuracy and Mean IoU](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/pixel-accuracy-and-mean-iou) | Medium | The standard segmentation scores |
+| 2 | [Dice Score and Soft Dice Loss](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/dice-score-and-soft-dice-loss) | Easy | The loss most segmentation models train with |
+| 3 | [Count Objects With Connected Components](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/count-objects-with-connected-components) | Medium | Turn a mask into separate objects |
+| 4 | [Bounding Box From a Mask](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/bounding-box-from-a-mask) | Easy | Instance masks to detection boxes |
+| 5 | [Run-Length Encode a Mask](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/run-length-encode-a-mask) | Easy | How COCO and Kaggle store masks |
+| 6 | [Normalise an Image for a Pretrained Model](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/normalise-an-image-for-a-pretrained-model) | Easy | ImageNet mean and std |
+| 7 | [Flip an Image and Its Boxes](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/flip-an-image-and-its-boxes) | Easy | Augmentation must move the labels too |
+| 8 | [Letterbox Resize for YOLO](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/letterbox-resize-for-yolo) | Medium | Keep the aspect ratio, pad the rest |
+| 9 | [Bilinear Upsampling](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/bilinear-upsampling) | Medium | How decoders grow feature maps |
+| 10 | [Track Shapes Through a U-Net](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/track-shapes-through-a-u-net) | Medium | Encoder, bottleneck, decoder with skips |
+| 11 | [Receptive Field of a CNN](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/receptive-field-of-a-cnn) | Medium | How much of the image one output sees |
+| 12 | [Dilated (Atrous) Convolution](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/dilated-atrous-convolution) | Medium | A wider view with the same weights |
+| 13 | [Generate Anchor Boxes](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/generate-anchor-boxes) | Easy | Priors for every location |
+| 14 | [Encode and Decode Box Offsets](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/encode-and-decode-box-offsets) | Medium | What the regression head predicts |
+| 15 | [Focal Loss](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/focal-loss) | Medium | Stop easy background boxes from dominating |
+| 16 | [Detection Average Precision](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/detection-average-precision) | Hard | The AP behind mAP |
+| 17 | [Find Keypoints in a Heatmap](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/find-keypoints-in-a-heatmap) | Medium | Pose estimation outputs |
+| 18 | [Grad-CAM Heatmap](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/grad-cam-heatmap) | Medium | Where did the model look? |
+| 19 | [CLIP Zero-Shot Classification](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/clip-zero-shot-classification) | Medium | Classify with labels written as text |
+| 20 | [Class Weights for Rare Pixels](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/class-weights-for-rare-pixels) | Easy | Median-frequency balancing |
 
 ## Build
 

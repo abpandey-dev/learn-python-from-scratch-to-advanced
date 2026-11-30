@@ -1,6 +1,6 @@
 # Deep Learning & LLMs
 
-13 topics · theory with 69 theory questions · 96 lessons from basics to advanced · 260 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF), and computer vision (segmentation, detection, keypoints, Grad-CAM, CLIP) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
+14 topics · theory with 75 theory questions · 101 lessons from basics to advanced · 280 practice questions with answers · Tensors, training, CNNs, RNNs, embeddings, attention and transformers, language models, building LLM apps, RAG, agents and evaluation, generative models (autoencoders, VAEs, GANs, diffusion), reinforcement learning (bandits, Q-learning, policy gradients, PPO, RLHF), computer vision (segmentation, detection, keypoints, Grad-CAM, CLIP), and graph neural networks (GCN, GraphSAGE, GAT, link prediction) · everything is built from scratch so you can see inside it, then written the efficient way, both shown running step by step.
 
 **Live site:** https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/
 
@@ -21,6 +21,7 @@ Every solution is run against its test cases by `build.py` before the site is ge
 - [Generative Models: Autoencoders, VAEs, GANs & Diffusion](#generative-models-autoencoders-vaes-gans-diffusion) — How models create new images, audio and data: autoencoders and reconstruction error, transposed convolutions, the VAE's reparameterisation trick, KL term and latent interpolation, GAN losses, vanishing gradients, mode collapse and the optimal discriminator, and diffusion — noise schedules, the forward jump, predicting noise, DDPM and DDIM steps, classifier-free guidance — plus FID and why Stable Diffusion works in a latent space.
 - [Reinforcement Learning: Bandits to RLHF](#reinforcement-learning-bandits-to-rlhf) — Learning by trial and error: exploration with ε-greedy and UCB, regret, discounted returns, Bellman equations, policy evaluation, value and policy iteration, Monte Carlo, TD(0), Q-learning vs SARSA, replay buffers, policy gradients, advantages and GAE, PPO's clipped objective, and the reward models behind RLHF.
 - [Computer Vision: Segmentation, Detection & Beyond](#computer-vision-segmentation-detection-beyond) — What computer-vision interviews test: segmentation metrics (pixel accuracy, mIoU, Dice), masks, connected components and RLE, preprocessing and augmentation with boxes, YOLO letterboxing, U-Net shapes, receptive fields, dilated convolutions, anchors and box offsets, focal loss, detection mAP, keypoint heatmaps, Grad-CAM and CLIP zero-shot classification.
+- [Graph Neural Networks](#graph-neural-networks) — Learning on networks of users, molecules, transactions and knowledge: adjacency and edge_index formats, GCN normalisation and layers, GraphSAGE and aggregators, graph attention, over-smoothing, k-hop receptive fields, readout and mini-batching, link prediction with Hits@K and MRR, label propagation, PageRank, random walks and skip-gram pairs, the Laplacian, TransE and the Weisfeiler–Lehman test.
 
 ## Tensors & Layers
 
@@ -346,6 +347,31 @@ Every solution is run against its test cases by `build.py` before the site is ge
 | 18 | [Grad-CAM Heatmap](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/grad-cam-heatmap) | Medium | Where did the model look? |
 | 19 | [CLIP Zero-Shot Classification](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/clip-zero-shot-classification) | Medium | Classify with labels written as text |
 | 20 | [Class Weights for Rare Pixels](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/computer-vision/class-weights-for-rare-pixels) | Easy | Median-frequency balancing |
+
+## Graph Neural Networks
+
+| # | Question | Level | Concept |
+|---|---|---|---|
+| 1 | [Adjacency Matrix and Degrees](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/adjacency-matrix-and-degrees) | Easy | From an edge list to a matrix |
+| 2 | [GCN Normalised Adjacency](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/gcn-normalised-adjacency) | Medium | Add self-loops, then scale by degree |
+| 3 | [One GCN Layer](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/one-gcn-layer) | Medium | Average neighbours, then transform |
+| 4 | [GraphSAGE Mean Aggregation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/graphsage-mean-aggregation) | Medium | Keep yourself, add your neighbourhood |
+| 5 | [Sum, Mean or Max Aggregation?](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/sum-mean-or-max-aggregation) | Easy | Which one can count? |
+| 6 | [Graph Attention Weights](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/graph-attention-weights) | Hard | Learn how much each neighbour matters |
+| 7 | [Watch Over-Smoothing Happen](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/watch-over-smoothing-happen) | Medium | Too many layers make every node look the same |
+| 8 | [k-Hop Neighbourhoods](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/k-hop-neighbourhoods) | Easy | What a k-layer GNN can see |
+| 9 | [Readout: From Nodes to a Graph](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/readout-from-nodes-to-a-graph) | Easy | Graph classification needs one vector per graph |
+| 10 | [Mini-Batch Several Graphs](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/mini-batch-several-graphs) | Easy | One big disconnected graph |
+| 11 | [Build edge_index With Self-Loops](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/build-edge-index-with-self-loops) | Easy | The format PyG expects |
+| 12 | [Score Candidate Links](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/score-candidate-links) | Easy | Will these two connect? |
+| 13 | [Hits@K and MRR](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/hits-k-and-mrr) | Medium | How link predictors are compared |
+| 14 | [Label Propagation](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/label-propagation) | Medium | Spread a few known labels across the graph |
+| 15 | [PageRank](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/pagerank) | Medium | Importance from the links pointing at you |
+| 16 | [A Random Walk](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/a-random-walk) | Easy | The raw material of DeepWalk and node2vec |
+| 17 | [Walks to Skip-Gram Pairs](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/walks-to-skip-gram-pairs) | Easy | Treat walks like sentences |
+| 18 | [The Graph Laplacian](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/the-graph-laplacian) | Medium | Spectral view of a graph |
+| 19 | [Knowledge-Graph Embeddings (TransE)](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/knowledge-graph-embeddings-transe) | Medium | Relations as translations |
+| 20 | [The Weisfeiler–Lehman Test](https://abpandey-dev.github.io/learn-python-from-scratch-to-advanced/deep-learning/#/q/graph-neural-networks/the-weisfeiler-lehman-test) | Hard | The limit of message-passing GNNs |
 
 ## Build
 
